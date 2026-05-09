@@ -1,0 +1,26 @@
+C:\Users\vicdu\Desktop\Proiect IP\Proiect IP\bin\Debug\Proiect IP.exe.config
+C:\Users\vicdu\Desktop\Proiect IP\Proiect IP\bin\Debug\Proiect IP.exe
+C:\Users\vicdu\Desktop\Proiect IP\Proiect IP\bin\Debug\Proiect IP.pdb
+C:\Users\vicdu\Desktop\Proiect IP\Proiect IP\obj\Debug\Proiect IP.csproj.AssemblyReference.cache
+C:\Users\vicdu\Desktop\Proiect IP\Proiect IP\obj\Debug\Proiect_IP.EcranBaschet.resources
+C:\Users\vicdu\Desktop\Proiect IP\Proiect IP\obj\Debug\Proiect_IP.EcranMeci.resources
+C:\Users\vicdu\Desktop\Proiect IP\Proiect IP\obj\Debug\Proiect_IP.Form1.resources
+C:\Users\vicdu\Desktop\Proiect IP\Proiect IP\obj\Debug\Proiect_IP.Properties.Resources.resources
+C:\Users\vicdu\Desktop\Proiect IP\Proiect IP\obj\Debug\Proiect IP.csproj.GenerateResource.cache
+C:\Users\vicdu\Desktop\Proiect IP\Proiect IP\obj\Debug\Proiect IP.csproj.CoreCompileInputs.cache
+C:\Users\vicdu\Desktop\Proiect IP\Proiect IP\obj\Debug\Proiect IP.exe
+C:\Users\vicdu\Desktop\Proiect IP\Proiect IP\obj\Debug\Proiect IP.pdb
+C:\Users\vicdu\Desktop\Proiect IP\Proiect IP\obj\Debug\Proiect_IP.EcranFormula1.resources
+C:\FACULTATE\IP\Proiect IP\2\Proiect IP\bin\Debug\Proiect IP.exe.config
+C:\FACULTATE\IP\Proiect IP\2\Proiect IP\bin\Debug\Proiect IP.exe
+C:\FACULTATE\IP\Proiect IP\2\Proiect IP\bin\Debug\Proiect IP.pdb
+C:\FACULTATE\IP\Proiect IP\2\Proiect IP\obj\Debug\Proiect IP.csproj.AssemblyReference.cache
+C:\FACULTATE\IP\Proiect IP\2\Proiect IP\obj\Debug\Proiect_IP.EcranBaschet.resources
+C:\FACULTATE\IP\Proiect IP\2\Proiect IP\obj\Debug\Proiect_IP.EcranFormula1.resources
+C:\FACULTATE\IP\Proiect IP\2\Proiect IP\obj\Debug\Proiect_IP.EcranMeci.resources
+C:\FACULTATE\IP\Proiect IP\2\Proiect IP\obj\Debug\Proiect_IP.Form1.resources
+C:\FACULTATE\IP\Proiect IP\2\Proiect IP\obj\Debug\Proiect_IP.Properties.Resources.resources
+C:\FACULTATE\IP\Proiect IP\2\Proiect IP\obj\Debug\Proiect IP.csproj.GenerateResource.cache
+C:\FACULTATE\IP\Proiect IP\2\Proiect IP\obj\Debug\Proiect IP.csproj.CoreCompileInputs.cache
+C:\FACULTATE\IP\Proiect IP\2\Proiect IP\obj\Debug\Proiect IP.exe
+C:\FACULTATE\IP\Proiect IP\2\Proiect IP\obj\Debug\Proiect IP.pdb

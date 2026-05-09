@@ -1,0 +1,1523 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FeedFotbal>
+  <Meci id="101" status="in_desfasurare">
+    <Data>16-05-2024</Data>
+    <Echipa1>Univ. Craiova</Echipa1>
+    <Echipa2>Man. City</Echipa2>
+    <Descriere>Univ. Craiova vs Man. City. Meci decisiv jucat pe o vreme variabilă. Suprafața de joc este excelentă.</Descriere>
+    <Scor>
+      <GoluriEchipa1>0</GoluriEchipa1>
+      <GoluriEchipa2>0</GoluriEchipa2>
+    </Scor>
+    <Statistici>
+      <CartonaseEchipa1>0</CartonaseEchipa1>
+      <CartonaseEchipa2>0</CartonaseEchipa2>
+      <CornereEchipa1>0</CornereEchipa1>
+      <CornereEchipa2>1</CornereEchipa2>
+      <PenaltyuriEchipa1>1</PenaltyuriEchipa1>
+      <PenaltyuriEchipa2>2</PenaltyuriEchipa2>
+      <SuturiEchipa1>1</SuturiEchipa1>
+      <SuturiEchipa2>1</SuturiEchipa2>
+    </Statistici>
+    <Evenimente>
+      <Eveniment minut="11" tip="Sut pe poarta" echipa="Univ. Craiova"></Eveniment>
+      <Eveniment minut="68" tip="Penalty Ratat" echipa="Man. City"></Eveniment>
+      <Eveniment minut="68" tip="Penalty Ratat" echipa="Univ. Craiova"></Eveniment>
+      <Eveniment minut="81" tip="Corner" echipa="Man. City"></Eveniment>
+      <Eveniment minut="82" tip="Penalty Ratat" echipa="Man. City"></Eveniment>
+      <Eveniment minut="90" tip="Sut pe poarta" echipa="Man. City"></Eveniment>
+    </Evenimente>
+  </Meci>
+  <Meci id="102" status="in_desfasurare">
+    <Data>23-05-2024</Data>
+    <Echipa1>PSG</Echipa1>
+    <Echipa2>Dortmund</Echipa2>
+    <Descriere>PSG vs Dortmund. Meci decisiv jucat pe o vreme variabilă. Suprafața de joc este excelentă.</Descriere>
+    <Scor>
+      <GoluriEchipa1>0</GoluriEchipa1>
+      <GoluriEchipa2>1</GoluriEchipa2>
+    </Scor>
+    <Statistici>
+      <CartonaseEchipa1>0</CartonaseEchipa1>
+      <CartonaseEchipa2>2</CartonaseEchipa2>
+      <CornereEchipa1>2</CornereEchipa1>
+      <CornereEchipa2>0</CornereEchipa2>
+      <PenaltyuriEchipa1>0</PenaltyuriEchipa1>
+      <PenaltyuriEchipa2>1</PenaltyuriEchipa2>
+      <SuturiEchipa1>0</SuturiEchipa1>
+      <SuturiEchipa2>0</SuturiEchipa2>
+    </Statistici>
+    <Evenimente>
+      <Eveniment minut="7" tip="Cartonas Galben" echipa="Dortmund"></Eveniment>
+      <Eveniment minut="18" tip="Corner" echipa="PSG"></Eveniment>
+      <Eveniment minut="19" tip="Cartonas Galben" echipa="Dortmund"></Eveniment>
+      <Eveniment minut="37" tip="Gol (Penalty)" echipa="Dortmund"></Eveniment>
+      <Eveniment minut="48" tip="Corner" echipa="PSG"></Eveniment>
+      <Eveniment minut="84" tip="Fault" echipa="PSG"></Eveniment>
+    </Evenimente>
+  </Meci>
+  <Meci id="103" status="in_desfasurare">
+    <Data>04-05-2024</Data>
+    <Echipa1>Real Madrid</Echipa1>
+    <Echipa2>Inter</Echipa2>
+    <Descriere>Real Madrid vs Inter. Meci decisiv jucat pe o vreme variabilă. Suprafața de joc este excelentă.</Descriere>
+    <Scor>
+      <GoluriEchipa1>2</GoluriEchipa1>
+      <GoluriEchipa2>0</GoluriEchipa2>
+    </Scor>
+    <Statistici>
+      <CartonaseEchipa1>0</CartonaseEchipa1>
+      <CartonaseEchipa2>1</CartonaseEchipa2>
+      <CornereEchipa1>0</CornereEchipa1>
+      <CornereEchipa2>0</CornereEchipa2>
+      <PenaltyuriEchipa1>2</PenaltyuriEchipa1>
+      <PenaltyuriEchipa2>1</PenaltyuriEchipa2>
+      <SuturiEchipa1>2</SuturiEchipa1>
+      <SuturiEchipa2>0</SuturiEchipa2>
+    </Statistici>
+    <Evenimente>
+      <Eveniment minut="25" tip="Cartonas Galben" echipa="Inter"></Eveniment>
+      <Eveniment minut="26" tip="Sut pe poarta" echipa="Real Madrid"></Eveniment>
+      <Eveniment minut="40" tip="Fault" echipa="Inter"></Eveniment>
+      <Eveniment minut="51" tip="Gol" echipa="Real Madrid"></Eveniment>
+      <Eveniment minut="56" tip="Gol" echipa="Real Madrid"></Eveniment>
+      <Eveniment minut="68" tip="Fault" echipa="Real Madrid"></Eveniment>
+      <Eveniment minut="73" tip="Penalty Ratat" echipa="Inter"></Eveniment>
+      <Eveniment minut="74" tip="Penalty Ratat" echipa="Real Madrid"></Eveniment>
+      <Eveniment minut="79" tip="Penalty Ratat" echipa="Real Madrid"></Eveniment>
+      <Eveniment minut="82" tip="Sut pe poarta" echipa="Real Madrid"></Eveniment>
+    </Evenimente>
+  </Meci>
+  <Meci id="104" status="in_desfasurare">
+    <Data>12-05-2024</Data>
+    <Echipa1>Bayern</Echipa1>
+    <Echipa2>FCSB</Echipa2>
+    <Descriere>Bayern vs FCSB. Meci decisiv jucat pe o vreme variabilă. Suprafața de joc este excelentă.</Descriere>
+    <Scor>
+      <GoluriEchipa1>3</GoluriEchipa1>
+      <GoluriEchipa2>0</GoluriEchipa2>
+    </Scor>
+    <Statistici>
+      <CartonaseEchipa1>0</CartonaseEchipa1>
+      <CartonaseEchipa2>2</CartonaseEchipa2>
+      <CornereEchipa1>2</CornereEchipa1>
+      <CornereEchipa2>1</CornereEchipa2>
+      <PenaltyuriEchipa1>2</PenaltyuriEchipa1>
+      <PenaltyuriEchipa2>0</PenaltyuriEchipa2>
+      <SuturiEchipa1>0</SuturiEchipa1>
+      <SuturiEchipa2>1</SuturiEchipa2>
+    </Statistici>
+    <Evenimente>
+      <Eveniment minut="28" tip="Corner" echipa="Bayern"></Eveniment>
+      <Eveniment minut="31" tip="Cartonas Rosu" echipa="FCSB"></Eveniment>
+      <Eveniment minut="34" tip="Corner" echipa="Bayern"></Eveniment>
+      <Eveniment minut="35" tip="Gol" echipa="Bayern"></Eveniment>
+      <Eveniment minut="39" tip="Sut pe poarta" echipa="FCSB"></Eveniment>
+      <Eveniment minut="39" tip="Gol (Penalty)" echipa="Bayern"></Eveniment>
+      <Eveniment minut="40" tip="Cartonas Rosu" echipa="FCSB"></Eveniment>
+      <Eveniment minut="51" tip="Gol (Penalty)" echipa="Bayern"></Eveniment>
+      <Eveniment minut="71" tip="Corner" echipa="FCSB"></Eveniment>
+      <Eveniment minut="80" tip="Fault" echipa="FCSB"></Eveniment>
+    </Evenimente>
+  </Meci>
+  <Meci id="105" status="in_desfasurare">
+    <Data>12-05-2024</Data>
+    <Echipa1>Rapid</Echipa1>
+    <Echipa2>Oțelul</Echipa2>
+    <Descriere>Rapid vs Oțelul. Meci decisiv jucat pe o vreme variabilă. Suprafața de joc este excelentă.</Descriere>
+    <Scor>
+      <GoluriEchipa1>0</GoluriEchipa1>
+      <GoluriEchipa2>1</GoluriEchipa2>
+    </Scor>
+    <Statistici>
+      <CartonaseEchipa1>0</CartonaseEchipa1>
+      <CartonaseEchipa2>1</CartonaseEchipa2>
+      <CornereEchipa1>1</CornereEchipa1>
+      <CornereEchipa2>0</CornereEchipa2>
+      <PenaltyuriEchipa1>0</PenaltyuriEchipa1>
+      <PenaltyuriEchipa2>3</PenaltyuriEchipa2>
+      <SuturiEchipa1>1</SuturiEchipa1>
+      <SuturiEchipa2>2</SuturiEchipa2>
+    </Statistici>
+    <Evenimente>
+      <Eveniment minut="4" tip="Sut pe poarta" echipa="Oțelul"></Eveniment>
+      <Eveniment minut="6" tip="Penalty Ratat" echipa="Oțelul"></Eveniment>
+      <Eveniment minut="13" tip="Corner" echipa="Rapid"></Eveniment>
+      <Eveniment minut="20" tip="Cartonas Galben" echipa="Oțelul"></Eveniment>
+      <Eveniment minut="50" tip="Sut pe poarta" echipa="Rapid"></Eveniment>
+      <Eveniment minut="56" tip="Sut pe poarta" echipa="Oțelul"></Eveniment>
+      <Eveniment minut="69" tip="Gol (Penalty)" echipa="Oțelul"></Eveniment>
+      <Eveniment minut="70" tip="Penalty Ratat" echipa="Oțelul"></Eveniment>
+    </Evenimente>
+  </Meci>
+  <Meci id="106" status="in_desfasurare">
+    <Data>01-05-2024</Data>
+    <Echipa1>Hermannstadt</Echipa1>
+    <Echipa2>Real Madrid</Echipa2>
+    <Descriere>Hermannstadt vs Real Madrid. Meci decisiv jucat pe o vreme variabilă. Suprafața de joc este excelentă.</Descriere>
+    <Scor>
+      <GoluriEchipa1>0</GoluriEchipa1>
+      <GoluriEchipa2>0</GoluriEchipa2>
+    </Scor>
+    <Statistici>
+      <CartonaseEchipa1>2</CartonaseEchipa1>
+      <CartonaseEchipa2>2</CartonaseEchipa2>
+      <CornereEchipa1>1</CornereEchipa1>
+      <CornereEchipa2>1</CornereEchipa2>
+      <PenaltyuriEchipa1>1</PenaltyuriEchipa1>
+      <PenaltyuriEchipa2>0</PenaltyuriEchipa2>
+      <SuturiEchipa1>0</SuturiEchipa1>
+      <SuturiEchipa2>0</SuturiEchipa2>
+    </Statistici>
+    <Evenimente>
+      <Eveniment minut="2" tip="Cartonas Rosu" echipa="Hermannstadt"></Eveniment>
+      <Eveniment minut="7" tip="Fault" echipa="Real Madrid"></Eveniment>
+      <Eveniment minut="21" tip="Corner" echipa="Hermannstadt"></Eveniment>
+      <Eveniment minut="29" tip="Cartonas Rosu" echipa="Real Madrid"></Eveniment>
+      <Eveniment minut="37" tip="Penalty Ratat" echipa="Hermannstadt"></Eveniment>
+      <Eveniment minut="53" tip="Cartonas Galben" echipa="Hermannstadt"></Eveniment>
+      <Eveniment minut="70" tip="Corner" echipa="Real Madrid"></Eveniment>
+      <Eveniment minut="84" tip="Cartonas Rosu" echipa="Real Madrid"></Eveniment>
+    </Evenimente>
+  </Meci>
+  <Meci id="107" status="in_desfasurare">
+    <Data>24-05-2024</Data>
+    <Echipa1>Dinamo</Echipa1>
+    <Echipa2>Univ. Craiova</Echipa2>
+    <Descriere>Dinamo vs Univ. Craiova. Meci decisiv jucat pe o vreme variabilă. Suprafața de joc este excelentă.</Descriere>
+    <Scor>
+      <GoluriEchipa1>2</GoluriEchipa1>
+      <GoluriEchipa2>2</GoluriEchipa2>
+    </Scor>
+    <Statistici>
+      <CartonaseEchipa1>0</CartonaseEchipa1>
+      <CartonaseEchipa2>1</CartonaseEchipa2>
+      <CornereEchipa1>0</CornereEchipa1>
+      <CornereEchipa2>0</CornereEchipa2>
+      <PenaltyuriEchipa1>3</PenaltyuriEchipa1>
+      <PenaltyuriEchipa2>1</PenaltyuriEchipa2>
+      <SuturiEchipa1>0</SuturiEchipa1>
+      <SuturiEchipa2>0</SuturiEchipa2>
+    </Statistici>
+    <Evenimente>
+      <Eveniment minut="10" tip="Gol (Penalty)" echipa="Univ. Craiova"></Eveniment>
+      <Eveniment minut="12" tip="Gol (Penalty)" echipa="Dinamo"></Eveniment>
+      <Eveniment minut="16" tip="Gol" echipa="Univ. Craiova"></Eveniment>
+      <Eveniment minut="31" tip="Fault" echipa="Univ. Craiova"></Eveniment>
+      <Eveniment minut="33" tip="Fault" echipa="Dinamo"></Eveniment>
+      <Eveniment minut="42" tip="Fault" echipa="Dinamo"></Eveniment>
+      <Eveniment minut="75" tip="Cartonas Galben" echipa="Univ. Craiova"></Eveniment>
+      <Eveniment minut="85" tip="Penalty Ratat" echipa="Dinamo"></Eveniment>
+      <Eveniment minut="90" tip="Gol (Penalty)" echipa="Dinamo"></Eveniment>
+    </Evenimente>
+  </Meci>
+  <Meci id="108" status="in_desfasurare">
+    <Data>21-05-2024</Data>
+    <Echipa1>PSG</Echipa1>
+    <Echipa2>Barcelona</Echipa2>
+    <Descriere>PSG vs Barcelona. Meci decisiv jucat pe o vreme variabilă. Suprafața de joc este excelentă.</Descriere>
+    <Scor>
+      <GoluriEchipa1>2</GoluriEchipa1>
+      <GoluriEchipa2>1</GoluriEchipa2>
+    </Scor>
+    <Statistici>
+      <CartonaseEchipa1>1</CartonaseEchipa1>
+      <CartonaseEchipa2>0</CartonaseEchipa2>
+      <CornereEchipa1>2</CornereEchipa1>
+      <CornereEchipa2>0</CornereEchipa2>
+      <PenaltyuriEchipa1>3</PenaltyuriEchipa1>
+      <PenaltyuriEchipa2>0</PenaltyuriEchipa2>
+      <SuturiEchipa1>0</SuturiEchipa1>
+      <SuturiEchipa2>0</SuturiEchipa2>
+    </Statistici>
+    <Evenimente>
+      <Eveniment minut="1" tip="Gol (Penalty)" echipa="PSG"></Eveniment>
+      <Eveniment minut="12" tip="Penalty Ratat" echipa="PSG"></Eveniment>
+      <Eveniment minut="15" tip="Corner" echipa="PSG"></Eveniment>
+      <Eveniment minut="31" tip="Corner" echipa="PSG"></Eveniment>
+      <Eveniment minut="38" tip="Gol" echipa="Barcelona"></Eveniment>
+      <Eveniment minut="43" tip="Gol (Penalty)" echipa="PSG"></Eveniment>
+      <Eveniment minut="47" tip="Cartonas Rosu" echipa="PSG"></Eveniment>
+      <Eveniment minut="53" tip="Fault" echipa="PSG"></Eveniment>
+      <Eveniment minut="63" tip="Fault" echipa="PSG"></Eveniment>
+    </Evenimente>
+  </Meci>
+  <Meci id="109" status="in_desfasurare">
+    <Data>21-05-2024</Data>
+    <Echipa1>Barcelona</Echipa1>
+    <Echipa2>FCSB</Echipa2>
+    <Descriere>Barcelona vs FCSB. Meci decisiv jucat pe o vreme variabilă. Suprafața de joc este excelentă.</Descriere>
+    <Scor>
+      <GoluriEchipa1>0</GoluriEchipa1>
+      <GoluriEchipa2>0</GoluriEchipa2>
+    </Scor>
+    <Statistici>
+      <CartonaseEchipa1>0</CartonaseEchipa1>
+      <CartonaseEchipa2>0</CartonaseEchipa2>
+      <CornereEchipa1>1</CornereEchipa1>
+      <CornereEchipa2>0</CornereEchipa2>
+      <PenaltyuriEchipa1>1</PenaltyuriEchipa1>
+      <PenaltyuriEchipa2>0</PenaltyuriEchipa2>
+      <SuturiEchipa1>2</SuturiEchipa1>
+      <SuturiEchipa2>1</SuturiEchipa2>
+    </Statistici>
+    <Evenimente>
+      <Eveniment minut="31" tip="Corner" echipa="Barcelona"></Eveniment>
+      <Eveniment minut="47" tip="Penalty Ratat" echipa="Barcelona"></Eveniment>
+      <Eveniment minut="50" tip="Sut pe poarta" echipa="Barcelona"></Eveniment>
+      <Eveniment minut="50" tip="Sut pe poarta" echipa="FCSB"></Eveniment>
+      <Eveniment minut="73" tip="Sut pe poarta" echipa="Barcelona"></Eveniment>
+    </Evenimente>
+  </Meci>
+  <Meci id="110" status="in_desfasurare">
+    <Data>05-05-2024</Data>
+    <Echipa1>FCSB</Echipa1>
+    <Echipa2>PSG</Echipa2>
+    <Descriere>FCSB vs PSG. Meci decisiv jucat pe o vreme variabilă. Suprafața de joc este excelentă.</Descriere>
+    <Scor>
+      <GoluriEchipa1>0</GoluriEchipa1>
+      <GoluriEchipa2>0</GoluriEchipa2>
+    </Scor>
+    <Statistici>
+      <CartonaseEchipa1>0</CartonaseEchipa1>
+      <CartonaseEchipa2>1</CartonaseEchipa2>
+      <CornereEchipa1>0</CornereEchipa1>
+      <CornereEchipa2>1</CornereEchipa2>
+      <PenaltyuriEchipa1>1</PenaltyuriEchipa1>
+      <PenaltyuriEchipa2>0</PenaltyuriEchipa2>
+      <SuturiEchipa1>0</SuturiEchipa1>
+      <SuturiEchipa2>0</SuturiEchipa2>
+    </Statistici>
+    <Evenimente>
+      <Eveniment minut="7" tip="Cartonas Rosu" echipa="PSG"></Eveniment>
+      <Eveniment minut="9" tip="Penalty Ratat" echipa="FCSB"></Eveniment>
+      <Eveniment minut="14" tip="Corner" echipa="PSG"></Eveniment>
+      <Eveniment minut="41" tip="Fault" echipa="FCSB"></Eveniment>
+      <Eveniment minut="41" tip="Fault" echipa="FCSB"></Eveniment>
+      <Eveniment minut="53" tip="Fault" echipa="PSG"></Eveniment>
+    </Evenimente>
+  </Meci>
+  <Meci id="111" status="in_desfasurare">
+    <Data>11-05-2024</Data>
+    <Echipa1>CFR Cluj</Echipa1>
+    <Echipa2>Liverpool</Echipa2>
+    <Descriere>CFR Cluj vs Liverpool. Meci decisiv jucat pe o vreme variabilă. Suprafața de joc este excelentă.</Descriere>
+    <Scor>
+      <GoluriEchipa1>1</GoluriEchipa1>
+      <GoluriEchipa2>0</GoluriEchipa2>
+    </Scor>
+    <Statistici>
+      <CartonaseEchipa1>2</CartonaseEchipa1>
+      <CartonaseEchipa2>0</CartonaseEchipa2>
+      <CornereEchipa1>1</CornereEchipa1>
+      <CornereEchipa2>1</CornereEchipa2>
+      <PenaltyuriEchipa1>0</PenaltyuriEchipa1>
+      <PenaltyuriEchipa2>1</PenaltyuriEchipa2>
+      <SuturiEchipa1>0</SuturiEchipa1>
+      <SuturiEchipa2>0</SuturiEchipa2>
+    </Statistici>
+    <Evenimente>
+      <Eveniment minut="8" tip="Corner" echipa="CFR Cluj"></Eveniment>
+      <Eveniment minut="26" tip="Cartonas Galben" echipa="CFR Cluj"></Eveniment>
+      <Eveniment minut="43" tip="Gol" echipa="CFR Cluj"></Eveniment>
+      <Eveniment minut="46" tip="Penalty Ratat" echipa="Liverpool"></Eveniment>
+      <Eveniment minut="49" tip="Cartonas Galben" echipa="CFR Cluj"></Eveniment>
+      <Eveniment minut="55" tip="Fault" echipa="Liverpool"></Eveniment>
+      <Eveniment minut="57" tip="Corner" echipa="Liverpool"></Eveniment>
+    </Evenimente>
+  </Meci>
+  <Meci id="112" status="in_desfasurare">
+    <Data>18-05-2024</Data>
+    <Echipa1>Liverpool</Echipa1>
+    <Echipa2>Dortmund</Echipa2>
+    <Descriere>Liverpool vs Dortmund. Meci decisiv jucat pe o vreme variabilă. Suprafața de joc este excelentă.</Descriere>
+    <Scor>
+      <GoluriEchipa1>4</GoluriEchipa1>
+      <GoluriEchipa2>2</GoluriEchipa2>
+    </Scor>
+    <Statistici>
+      <CartonaseEchipa1>0</CartonaseEchipa1>
+      <CartonaseEchipa2>0</CartonaseEchipa2>
+      <CornereEchipa1>0</CornereEchipa1>
+      <CornereEchipa2>1</CornereEchipa2>
+      <PenaltyuriEchipa1>1</PenaltyuriEchipa1>
+      <PenaltyuriEchipa2>3</PenaltyuriEchipa2>
+      <SuturiEchipa1>1</SuturiEchipa1>
+      <SuturiEchipa2>0</SuturiEchipa2>
+    </Statistici>
+    <Evenimente>
+      <Eveniment minut="8" tip="Gol (Penalty)" echipa="Dortmund"></Eveniment>
+      <Eveniment minut="25" tip="Corner" echipa="Dortmund"></Eveniment>
+      <Eveniment minut="29" tip="Gol (Penalty)" echipa="Dortmund"></Eveniment>
+      <Eveniment minut="47" tip="Gol (Penalty)" echipa="Liverpool"></Eveniment>
+      <Eveniment minut="56" tip="Fault" echipa="Dortmund"></Eveniment>
+      <Eveniment minut="57" tip="Gol" echipa="Liverpool"></Eveniment>
+      <Eveniment minut="62" tip="Penalty Ratat" echipa="Dortmund"></Eveniment>
+      <Eveniment minut="68" tip="Sut pe poarta" echipa="Liverpool"></Eveniment>
+      <Eveniment minut="77" tip="Gol" echipa="Liverpool"></Eveniment>
+      <Eveniment minut="83" tip="Gol" echipa="Liverpool"></Eveniment>
+    </Evenimente>
+  </Meci>
+  <Meci id="113" status="in_desfasurare">
+    <Data>28-05-2024</Data>
+    <Echipa1>Univ. Craiova</Echipa1>
+    <Echipa2>UTA Arad</Echipa2>
+    <Descriere>Univ. Craiova vs UTA Arad. Meci decisiv jucat pe o vreme variabilă. Suprafața de joc este excelentă.</Descriere>
+    <Scor>
+      <GoluriEchipa1>0</GoluriEchipa1>
+      <GoluriEchipa2>2</GoluriEchipa2>
+    </Scor>
+    <Statistici>
+      <CartonaseEchipa1>0</CartonaseEchipa1>
+      <CartonaseEchipa2>1</CartonaseEchipa2>
+      <CornereEchipa1>1</CornereEchipa1>
+      <CornereEchipa2>1</CornereEchipa2>
+      <PenaltyuriEchipa1>0</PenaltyuriEchipa1>
+      <PenaltyuriEchipa2>4</PenaltyuriEchipa2>
+      <SuturiEchipa1>1</SuturiEchipa1>
+      <SuturiEchipa2>0</SuturiEchipa2>
+    </Statistici>
+    <Evenimente>
+      <Eveniment minut="9" tip="Gol (Penalty)" echipa="UTA Arad"></Eveniment>
+      <Eveniment minut="17" tip="Gol (Penalty)" echipa="UTA Arad"></Eveniment>
+      <Eveniment minut="23" tip="Corner" echipa="Univ. Craiova"></Eveniment>
+      <Eveniment minut="36" tip="Fault" echipa="UTA Arad"></Eveniment>
+      <Eveniment minut="49" tip="Corner" echipa="UTA Arad"></Eveniment>
+      <Eveniment minut="56" tip="Cartonas Rosu" echipa="UTA Arad"></Eveniment>
+      <Eveniment minut="69" tip="Sut pe poarta" echipa="Univ. Craiova"></Eveniment>
+      <Eveniment minut="73" tip="Penalty Ratat" echipa="UTA Arad"></Eveniment>
+      <Eveniment minut="90" tip="Penalty Ratat" echipa="UTA Arad"></Eveniment>
+    </Evenimente>
+  </Meci>
+  <Meci id="114" status="in_desfasurare">
+    <Data>17-05-2024</Data>
+    <Echipa1>Univ. Craiova</Echipa1>
+    <Echipa2>UTA Arad</Echipa2>
+    <Descriere>Univ. Craiova vs UTA Arad. Meci decisiv jucat pe o vreme variabilă. Suprafața de joc este excelentă.</Descriere>
+    <Scor>
+      <GoluriEchipa1>2</GoluriEchipa1>
+      <GoluriEchipa2>1</GoluriEchipa2>
+    </Scor>
+    <Statistici>
+      <CartonaseEchipa1>2</CartonaseEchipa1>
+      <CartonaseEchipa2>3</CartonaseEchipa2>
+      <CornereEchipa1>0</CornereEchipa1>
+      <CornereEchipa2>1</CornereEchipa2>
+      <PenaltyuriEchipa1>0</PenaltyuriEchipa1>
+      <PenaltyuriEchipa2>0</PenaltyuriEchipa2>
+      <SuturiEchipa1>0</SuturiEchipa1>
+      <SuturiEchipa2>0</SuturiEchipa2>
+    </Statistici>
+    <Evenimente>
+      <Eveniment minut="13" tip="Fault" echipa="UTA Arad"></Eveniment>
+      <Eveniment minut="15" tip="Fault" echipa="UTA Arad"></Eveniment>
+      <Eveniment minut="25" tip="Gol" echipa="UTA Arad"></Eveniment>
+      <Eveniment minut="27" tip="Gol" echipa="Univ. Craiova"></Eveniment>
+      <Eveniment minut="41" tip="Cartonas Galben" echipa="UTA Arad"></Eveniment>
+      <Eveniment minut="44" tip="Cartonas Galben" echipa="Univ. Craiova"></Eveniment>
+      <Eveniment minut="46" tip="Gol" echipa="Univ. Craiova"></Eveniment>
+      <Eveniment minut="47" tip="Cartonas Rosu" echipa="UTA Arad"></Eveniment>
+      <Eveniment minut="49" tip="Cartonas Galben" echipa="Univ. Craiova"></Eveniment>
+      <Eveniment minut="54" tip="Corner" echipa="UTA Arad"></Eveniment>
+      <Eveniment minut="76" tip="Fault" echipa="UTA Arad"></Eveniment>
+      <Eveniment minut="79" tip="Cartonas Rosu" echipa="UTA Arad"></Eveniment>
+    </Evenimente>
+  </Meci>
+  <Meci id="115" status="in_desfasurare">
+    <Data>16-05-2024</Data>
+    <Echipa1>Dortmund</Echipa1>
+    <Echipa2>FCSB</Echipa2>
+    <Descriere>Dortmund vs FCSB. Meci decisiv jucat pe o vreme variabilă. Suprafața de joc este excelentă.</Descriere>
+    <Scor>
+      <GoluriEchipa1>1</GoluriEchipa1>
+      <GoluriEchipa2>0</GoluriEchipa2>
+    </Scor>
+    <Statistici>
+      <CartonaseEchipa1>0</CartonaseEchipa1>
+      <CartonaseEchipa2>2</CartonaseEchipa2>
+      <CornereEchipa1>1</CornereEchipa1>
+      <CornereEchipa2>0</CornereEchipa2>
+      <PenaltyuriEchipa1>1</PenaltyuriEchipa1>
+      <PenaltyuriEchipa2>0</PenaltyuriEchipa2>
+      <SuturiEchipa1>0</SuturiEchipa1>
+      <SuturiEchipa2>0</SuturiEchipa2>
+    </Statistici>
+    <Evenimente>
+      <Eveniment minut="17" tip="Gol" echipa="Dortmund"></Eveniment>
+      <Eveniment minut="27" tip="Cartonas Rosu" echipa="FCSB"></Eveniment>
+      <Eveniment minut="54" tip="Corner" echipa="Dortmund"></Eveniment>
+      <Eveniment minut="65" tip="Penalty Ratat" echipa="Dortmund"></Eveniment>
+      <Eveniment minut="83" tip="Cartonas Galben" echipa="FCSB"></Eveniment>
+    </Evenimente>
+  </Meci>
+  <Meci id="116" status="in_desfasurare">
+    <Data>23-05-2024</Data>
+    <Echipa1>PSG</Echipa1>
+    <Echipa2>FCSB</Echipa2>
+    <Descriere>PSG vs FCSB. Meci decisiv jucat pe o vreme variabilă. Suprafața de joc este excelentă.</Descriere>
+    <Scor>
+      <GoluriEchipa1>2</GoluriEchipa1>
+      <GoluriEchipa2>2</GoluriEchipa2>
+    </Scor>
+    <Statistici>
+      <CartonaseEchipa1>1</CartonaseEchipa1>
+      <CartonaseEchipa2>1</CartonaseEchipa2>
+      <CornereEchipa1>0</CornereEchipa1>
+      <CornereEchipa2>0</CornereEchipa2>
+      <PenaltyuriEchipa1>1</PenaltyuriEchipa1>
+      <PenaltyuriEchipa2>5</PenaltyuriEchipa2>
+      <SuturiEchipa1>0</SuturiEchipa1>
+      <SuturiEchipa2>1</SuturiEchipa2>
+    </Statistici>
+    <Evenimente>
+      <Eveniment minut="1" tip="Cartonas Rosu" echipa="PSG"></Eveniment>
+      <Eveniment minut="12" tip="Fault" echipa="FCSB"></Eveniment>
+      <Eveniment minut="20" tip="Sut pe poarta" echipa="FCSB"></Eveniment>
+      <Eveniment minut="55" tip="Cartonas Galben" echipa="FCSB"></Eveniment>
+      <Eveniment minut="62" tip="Gol (Penalty)" echipa="PSG"></Eveniment>
+      <Eveniment minut="66" tip="Penalty Ratat" echipa="FCSB"></Eveniment>
+      <Eveniment minut="68" tip="Gol" echipa="PSG"></Eveniment>
+      <Eveniment minut="70" tip="Penalty Ratat" echipa="FCSB"></Eveniment>
+      <Eveniment minut="75" tip="Gol (Penalty)" echipa="FCSB"></Eveniment>
+      <Eveniment minut="79" tip="Penalty Ratat" echipa="FCSB"></Eveniment>
+      <Eveniment minut="89" tip="Gol (Penalty)" echipa="FCSB"></Eveniment>
+    </Evenimente>
+  </Meci>
+  <Meci id="117" status="in_desfasurare">
+    <Data>23-05-2024</Data>
+    <Echipa1>CFR Cluj</Echipa1>
+    <Echipa2>Farul</Echipa2>
+    <Descriere>CFR Cluj vs Farul. Meci decisiv jucat pe o vreme variabilă. Suprafața de joc este excelentă.</Descriere>
+    <Scor>
+      <GoluriEchipa1>2</GoluriEchipa1>
+      <GoluriEchipa2>2</GoluriEchipa2>
+    </Scor>
+    <Statistici>
+      <CartonaseEchipa1>0</CartonaseEchipa1>
+      <CartonaseEchipa2>3</CartonaseEchipa2>
+      <CornereEchipa1>1</CornereEchipa1>
+      <CornereEchipa2>0</CornereEchipa2>
+      <PenaltyuriEchipa1>2</PenaltyuriEchipa1>
+      <PenaltyuriEchipa2>2</PenaltyuriEchipa2>
+      <SuturiEchipa1>2</SuturiEchipa1>
+      <SuturiEchipa2>1</SuturiEchipa2>
+    </Statistici>
+    <Evenimente>
+      <Eveniment minut="4" tip="Gol (Penalty)" echipa="CFR Cluj"></Eveniment>
+      <Eveniment minut="9" tip="Penalty Ratat" echipa="CFR Cluj"></Eveniment>
+      <Eveniment minut="11" tip="Corner" echipa="CFR Cluj"></Eveniment>
+      <Eveniment minut="27" tip="Gol" echipa="CFR Cluj"></Eveniment>
+      <Eveniment minut="27" tip="Sut pe poarta" echipa="CFR Cluj"></Eveniment>
+      <Eveniment minut="29" tip="Cartonas Rosu" echipa="Farul"></Eveniment>
+      <Eveniment minut="34" tip="Cartonas Rosu" echipa="Farul"></Eveniment>
+      <Eveniment minut="38" tip="Sut pe poarta" echipa="Farul"></Eveniment>
+      <Eveniment minut="40" tip="Gol (Penalty)" echipa="Farul"></Eveniment>
+      <Eveniment minut="62" tip="Sut pe poarta" echipa="CFR Cluj"></Eveniment>
+      <Eveniment minut="68" tip="Cartonas Galben" echipa="Farul"></Eveniment>
+      <Eveniment minut="72" tip="Gol (Penalty)" echipa="Farul"></Eveniment>
+    </Evenimente>
+  </Meci>
+  <Meci id="118" status="in_desfasurare">
+    <Data>28-05-2024</Data>
+    <Echipa1>UTA Arad</Echipa1>
+    <Echipa2>FCSB</Echipa2>
+    <Descriere>UTA Arad vs FCSB. Meci decisiv jucat pe o vreme variabilă. Suprafața de joc este excelentă.</Descriere>
+    <Scor>
+      <GoluriEchipa1>1</GoluriEchipa1>
+      <GoluriEchipa2>2</GoluriEchipa2>
+    </Scor>
+    <Statistici>
+      <CartonaseEchipa1>1</CartonaseEchipa1>
+      <CartonaseEchipa2>1</CartonaseEchipa2>
+      <CornereEchipa1>0</CornereEchipa1>
+      <CornereEchipa2>0</CornereEchipa2>
+      <PenaltyuriEchipa1>1</PenaltyuriEchipa1>
+      <PenaltyuriEchipa2>0</PenaltyuriEchipa2>
+      <SuturiEchipa1>1</SuturiEchipa1>
+      <SuturiEchipa2>0</SuturiEchipa2>
+    </Statistici>
+    <Evenimente>
+      <Eveniment minut="22" tip="Cartonas Rosu" echipa="FCSB"></Eveniment>
+      <Eveniment minut="24" tip="Fault" echipa="UTA Arad"></Eveniment>
+      <Eveniment minut="36" tip="Sut pe poarta" echipa="UTA Arad"></Eveniment>
+      <Eveniment minut="61" tip="Gol" echipa="FCSB"></Eveniment>
+      <Eveniment minut="63" tip="Cartonas Rosu" echipa="UTA Arad"></Eveniment>
+      <Eveniment minut="69" tip="Gol (Penalty)" echipa="UTA Arad"></Eveniment>
+      <Eveniment minut="77" tip="Gol" echipa="FCSB"></Eveniment>
+    </Evenimente>
+  </Meci>
+  <Meci id="119" status="in_desfasurare">
+    <Data>23-05-2024</Data>
+    <Echipa1>FCSB</Echipa1>
+    <Echipa2>Farul</Echipa2>
+    <Descriere>FCSB vs Farul. Meci decisiv jucat pe o vreme variabilă. Suprafața de joc este excelentă.</Descriere>
+    <Scor>
+      <GoluriEchipa1>0</GoluriEchipa1>
+      <GoluriEchipa2>2</GoluriEchipa2>
+    </Scor>
+    <Statistici>
+      <CartonaseEchipa1>1</CartonaseEchipa1>
+      <CartonaseEchipa2>2</CartonaseEchipa2>
+      <CornereEchipa1>0</CornereEchipa1>
+      <CornereEchipa2>2</CornereEchipa2>
+      <PenaltyuriEchipa1>0</PenaltyuriEchipa1>
+      <PenaltyuriEchipa2>2</PenaltyuriEchipa2>
+      <SuturiEchipa1>1</SuturiEchipa1>
+      <SuturiEchipa2>0</SuturiEchipa2>
+    </Statistici>
+    <Evenimente>
+      <Eveniment minut="12" tip="Cartonas Galben" echipa="Farul"></Eveniment>
+      <Eveniment minut="21" tip="Sut pe poarta" echipa="FCSB"></Eveniment>
+      <Eveniment minut="39" tip="Gol (Penalty)" echipa="Farul"></Eveniment>
+      <Eveniment minut="47" tip="Corner" echipa="Farul"></Eveniment>
+      <Eveniment minut="52" tip="Cartonas Rosu" echipa="Farul"></Eveniment>
+      <Eveniment minut="57" tip="Corner" echipa="Farul"></Eveniment>
+      <Eveniment minut="59" tip="Cartonas Galben" echipa="FCSB"></Eveniment>
+      <Eveniment minut="86" tip="Gol (Penalty)" echipa="Farul"></Eveniment>
+    </Evenimente>
+  </Meci>
+  <Meci id="120" status="in_desfasurare">
+    <Data>06-05-2024</Data>
+    <Echipa1>Petrolul</Echipa1>
+    <Echipa2>Bayern</Echipa2>
+    <Descriere>Petrolul vs Bayern. Meci decisiv jucat pe o vreme variabilă. Suprafața de joc este excelentă.</Descriere>
+    <Scor>
+      <GoluriEchipa1>1</GoluriEchipa1>
+      <GoluriEchipa2>1</GoluriEchipa2>
+    </Scor>
+    <Statistici>
+      <CartonaseEchipa1>1</CartonaseEchipa1>
+      <CartonaseEchipa2>2</CartonaseEchipa2>
+      <CornereEchipa1>1</CornereEchipa1>
+      <CornereEchipa2>0</CornereEchipa2>
+      <PenaltyuriEchipa1>0</PenaltyuriEchipa1>
+      <PenaltyuriEchipa2>0</PenaltyuriEchipa2>
+      <SuturiEchipa1>0</SuturiEchipa1>
+      <SuturiEchipa2>2</SuturiEchipa2>
+    </Statistici>
+    <Evenimente>
+      <Eveniment minut="12" tip="Cartonas Galben" echipa="Bayern"></Eveniment>
+      <Eveniment minut="25" tip="Cartonas Rosu" echipa="Bayern"></Eveniment>
+      <Eveniment minut="28" tip="Sut pe poarta" echipa="Bayern"></Eveniment>
+      <Eveniment minut="33" tip="Sut pe poarta" echipa="Bayern"></Eveniment>
+      <Eveniment minut="50" tip="Fault" echipa="Petrolul"></Eveniment>
+      <Eveniment minut="57" tip="Fault" echipa="Bayern"></Eveniment>
+      <Eveniment minut="57" tip="Gol" echipa="Bayern"></Eveniment>
+      <Eveniment minut="64" tip="Fault" echipa="Petrolul"></Eveniment>
+      <Eveniment minut="67" tip="Gol" echipa="Petrolul"></Eveniment>
+      <Eveniment minut="83" tip="Corner" echipa="Petrolul"></Eveniment>
+      <Eveniment minut="86" tip="Cartonas Galben" echipa="Petrolul"></Eveniment>
+    </Evenimente>
+  </Meci>
+  <Meci id="121" status="in_desfasurare">
+    <Data>10-05-2024</Data>
+    <Echipa1>Real Madrid</Echipa1>
+    <Echipa2>Hermannstadt</Echipa2>
+    <Descriere>Real Madrid vs Hermannstadt. Meci decisiv jucat pe o vreme variabilă. Suprafața de joc este excelentă.</Descriere>
+    <Scor>
+      <GoluriEchipa1>1</GoluriEchipa1>
+      <GoluriEchipa2>0</GoluriEchipa2>
+    </Scor>
+    <Statistici>
+      <CartonaseEchipa1>0</CartonaseEchipa1>
+      <CartonaseEchipa2>2</CartonaseEchipa2>
+      <CornereEchipa1>0</CornereEchipa1>
+      <CornereEchipa2>0</CornereEchipa2>
+      <PenaltyuriEchipa1>0</PenaltyuriEchipa1>
+      <PenaltyuriEchipa2>1</PenaltyuriEchipa2>
+      <SuturiEchipa1>1</SuturiEchipa1>
+      <SuturiEchipa2>0</SuturiEchipa2>
+    </Statistici>
+    <Evenimente>
+      <Eveniment minut="23" tip="Cartonas Galben" echipa="Hermannstadt"></Eveniment>
+      <Eveniment minut="47" tip="Gol" echipa="Real Madrid"></Eveniment>
+      <Eveniment minut="52" tip="Penalty Ratat" echipa="Hermannstadt"></Eveniment>
+      <Eveniment minut="54" tip="Sut pe poarta" echipa="Real Madrid"></Eveniment>
+      <Eveniment minut="56" tip="Cartonas Galben" echipa="Hermannstadt"></Eveniment>
+    </Evenimente>
+  </Meci>
+  <Meci id="122" status="in_desfasurare">
+    <Data>23-05-2024</Data>
+    <Echipa1>UTA Arad</Echipa1>
+    <Echipa2>Inter</Echipa2>
+    <Descriere>UTA Arad vs Inter. Meci decisiv jucat pe o vreme variabilă. Suprafața de joc este excelentă.</Descriere>
+    <Scor>
+      <GoluriEchipa1>1</GoluriEchipa1>
+      <GoluriEchipa2>0</GoluriEchipa2>
+    </Scor>
+    <Statistici>
+      <CartonaseEchipa1>1</CartonaseEchipa1>
+      <CartonaseEchipa2>1</CartonaseEchipa2>
+      <CornereEchipa1>1</CornereEchipa1>
+      <CornereEchipa2>1</CornereEchipa2>
+      <PenaltyuriEchipa1>2</PenaltyuriEchipa1>
+      <PenaltyuriEchipa2>2</PenaltyuriEchipa2>
+      <SuturiEchipa1>1</SuturiEchipa1>
+      <SuturiEchipa2>0</SuturiEchipa2>
+    </Statistici>
+    <Evenimente>
+      <Eveniment minut="10" tip="Penalty Ratat" echipa="Inter"></Eveniment>
+      <Eveniment minut="15" tip="Corner" echipa="UTA Arad"></Eveniment>
+      <Eveniment minut="24" tip="Cartonas Galben" echipa="Inter"></Eveniment>
+      <Eveniment minut="27" tip="Cartonas Galben" echipa="UTA Arad"></Eveniment>
+      <Eveniment minut="28" tip="Penalty Ratat" echipa="UTA Arad"></Eveniment>
+      <Eveniment minut="30" tip="Fault" echipa="Inter"></Eveniment>
+      <Eveniment minut="58" tip="Gol (Penalty)" echipa="UTA Arad"></Eveniment>
+      <Eveniment minut="66" tip="Fault" echipa="UTA Arad"></Eveniment>
+      <Eveniment minut="87" tip="Sut pe poarta" echipa="UTA Arad"></Eveniment>
+      <Eveniment minut="87" tip="Penalty Ratat" echipa="Inter"></Eveniment>
+      <Eveniment minut="89" tip="Corner" echipa="Inter"></Eveniment>
+    </Evenimente>
+  </Meci>
+  <Meci id="123" status="in_desfasurare">
+    <Data>10-05-2024</Data>
+    <Echipa1>CFR Cluj</Echipa1>
+    <Echipa2>FCSB</Echipa2>
+    <Descriere>CFR Cluj vs FCSB. Meci decisiv jucat pe o vreme variabilă. Suprafața de joc este excelentă.</Descriere>
+    <Scor>
+      <GoluriEchipa1>0</GoluriEchipa1>
+      <GoluriEchipa2>1</GoluriEchipa2>
+    </Scor>
+    <Statistici>
+      <CartonaseEchipa1>2</CartonaseEchipa1>
+      <CartonaseEchipa2>1</CartonaseEchipa2>
+      <CornereEchipa1>1</CornereEchipa1>
+      <CornereEchipa2>0</CornereEchipa2>
+      <PenaltyuriEchipa1>0</PenaltyuriEchipa1>
+      <PenaltyuriEchipa2>0</PenaltyuriEchipa2>
+      <SuturiEchipa1>3</SuturiEchipa1>
+      <SuturiEchipa2>0</SuturiEchipa2>
+    </Statistici>
+    <Evenimente>
+      <Eveniment minut="12" tip="Sut pe poarta" echipa="CFR Cluj"></Eveniment>
+      <Eveniment minut="22" tip="Corner" echipa="CFR Cluj"></Eveniment>
+      <Eveniment minut="28" tip="Cartonas Galben" echipa="FCSB"></Eveniment>
+      <Eveniment minut="29" tip="Cartonas Galben" echipa="CFR Cluj"></Eveniment>
+      <Eveniment minut="47" tip="Fault" echipa="CFR Cluj"></Eveniment>
+      <Eveniment minut="48" tip="Fault" echipa="CFR Cluj"></Eveniment>
+      <Eveniment minut="60" tip="Cartonas Rosu" echipa="CFR Cluj"></Eveniment>
+      <Eveniment minut="64" tip="Fault" echipa="CFR Cluj"></Eveniment>
+      <Eveniment minut="67" tip="Sut pe poarta" echipa="CFR Cluj"></Eveniment>
+      <Eveniment minut="69" tip="Gol" echipa="FCSB"></Eveniment>
+      <Eveniment minut="75" tip="Sut pe poarta" echipa="CFR Cluj"></Eveniment>
+    </Evenimente>
+  </Meci>
+  <Meci id="124" status="in_desfasurare">
+    <Data>13-05-2024</Data>
+    <Echipa1>Liverpool</Echipa1>
+    <Echipa2>Barcelona</Echipa2>
+    <Descriere>Liverpool vs Barcelona. Meci decisiv jucat pe o vreme variabilă. Suprafața de joc este excelentă.</Descriere>
+    <Scor>
+      <GoluriEchipa1>1</GoluriEchipa1>
+      <GoluriEchipa2>1</GoluriEchipa2>
+    </Scor>
+    <Statistici>
+      <CartonaseEchipa1>2</CartonaseEchipa1>
+      <CartonaseEchipa2>0</CartonaseEchipa2>
+      <CornereEchipa1>0</CornereEchipa1>
+      <CornereEchipa2>1</CornereEchipa2>
+      <PenaltyuriEchipa1>1</PenaltyuriEchipa1>
+      <PenaltyuriEchipa2>2</PenaltyuriEchipa2>
+      <SuturiEchipa1>0</SuturiEchipa1>
+      <SuturiEchipa2>0</SuturiEchipa2>
+    </Statistici>
+    <Evenimente>
+      <Eveniment minut="11" tip="Cartonas Galben" echipa="Liverpool"></Eveniment>
+      <Eveniment minut="21" tip="Penalty Ratat" echipa="Barcelona"></Eveniment>
+      <Eveniment minut="25" tip="Penalty Ratat" echipa="Liverpool"></Eveniment>
+      <Eveniment minut="32" tip="Corner" echipa="Barcelona"></Eveniment>
+      <Eveniment minut="76" tip="Cartonas Rosu" echipa="Liverpool"></Eveniment>
+      <Eveniment minut="90" tip="Gol (Penalty)" echipa="Barcelona"></Eveniment>
+      <Eveniment minut="90" tip="Gol" echipa="Liverpool"></Eveniment>
+    </Evenimente>
+  </Meci>
+  <Meci id="125" status="in_desfasurare">
+    <Data>07-05-2024</Data>
+    <Echipa1>Man. City</Echipa1>
+    <Echipa2>Arsenal</Echipa2>
+    <Descriere>Man. City vs Arsenal. Meci decisiv jucat pe o vreme variabilă. Suprafața de joc este excelentă.</Descriere>
+    <Scor>
+      <GoluriEchipa1>1</GoluriEchipa1>
+      <GoluriEchipa2>3</GoluriEchipa2>
+    </Scor>
+    <Statistici>
+      <CartonaseEchipa1>1</CartonaseEchipa1>
+      <CartonaseEchipa2>0</CartonaseEchipa2>
+      <CornereEchipa1>1</CornereEchipa1>
+      <CornereEchipa2>0</CornereEchipa2>
+      <PenaltyuriEchipa1>2</PenaltyuriEchipa1>
+      <PenaltyuriEchipa2>3</PenaltyuriEchipa2>
+      <SuturiEchipa1>3</SuturiEchipa1>
+      <SuturiEchipa2>0</SuturiEchipa2>
+    </Statistici>
+    <Evenimente>
+      <Eveniment minut="12" tip="Sut pe poarta" echipa="Man. City"></Eveniment>
+      <Eveniment minut="14" tip="Cartonas Galben" echipa="Man. City"></Eveniment>
+      <Eveniment minut="22" tip="Sut pe poarta" echipa="Man. City"></Eveniment>
+      <Eveniment minut="30" tip="Penalty Ratat" echipa="Man. City"></Eveniment>
+      <Eveniment minut="34" tip="Penalty Ratat" echipa="Man. City"></Eveniment>
+      <Eveniment minut="55" tip="Gol (Penalty)" echipa="Arsenal"></Eveniment>
+      <Eveniment minut="61" tip="Corner" echipa="Man. City"></Eveniment>
+      <Eveniment minut="69" tip="Gol (Penalty)" echipa="Arsenal"></Eveniment>
+      <Eveniment minut="70" tip="Sut pe poarta" echipa="Man. City"></Eveniment>
+      <Eveniment minut="80" tip="Gol (Penalty)" echipa="Arsenal"></Eveniment>
+      <Eveniment minut="88" tip="Gol" echipa="Man. City"></Eveniment>
+    </Evenimente>
+  </Meci>
+  <Meci id="126" status="in_desfasurare">
+    <Data>01-05-2024</Data>
+    <Echipa1>Arsenal</Echipa1>
+    <Echipa2>Bayern</Echipa2>
+    <Descriere>Arsenal vs Bayern. Meci decisiv jucat pe o vreme variabilă. Suprafața de joc este excelentă.</Descriere>
+    <Scor>
+      <GoluriEchipa1>1</GoluriEchipa1>
+      <GoluriEchipa2>0</GoluriEchipa2>
+    </Scor>
+    <Statistici>
+      <CartonaseEchipa1>1</CartonaseEchipa1>
+      <CartonaseEchipa2>0</CartonaseEchipa2>
+      <CornereEchipa1>2</CornereEchipa1>
+      <CornereEchipa2>1</CornereEchipa2>
+      <PenaltyuriEchipa1>1</PenaltyuriEchipa1>
+      <PenaltyuriEchipa2>1</PenaltyuriEchipa2>
+      <SuturiEchipa1>2</SuturiEchipa1>
+      <SuturiEchipa2>0</SuturiEchipa2>
+    </Statistici>
+    <Evenimente>
+      <Eveniment minut="2" tip="Gol (Penalty)" echipa="Arsenal"></Eveniment>
+      <Eveniment minut="14" tip="Corner" echipa="Arsenal"></Eveniment>
+      <Eveniment minut="27" tip="Penalty Ratat" echipa="Bayern"></Eveniment>
+      <Eveniment minut="32" tip="Cartonas Rosu" echipa="Arsenal"></Eveniment>
+      <Eveniment minut="52" tip="Corner" echipa="Bayern"></Eveniment>
+      <Eveniment minut="56" tip="Sut pe poarta" echipa="Arsenal"></Eveniment>
+      <Eveniment minut="60" tip="Sut pe poarta" echipa="Arsenal"></Eveniment>
+      <Eveniment minut="88" tip="Corner" echipa="Arsenal"></Eveniment>
+    </Evenimente>
+  </Meci>
+  <Meci id="127" status="in_desfasurare">
+    <Data>24-05-2024</Data>
+    <Echipa1>Farul</Echipa1>
+    <Echipa2>Man. City</Echipa2>
+    <Descriere>Farul vs Man. City. Meci decisiv jucat pe o vreme variabilă. Suprafața de joc este excelentă.</Descriere>
+    <Scor>
+      <GoluriEchipa1>1</GoluriEchipa1>
+      <GoluriEchipa2>0</GoluriEchipa2>
+    </Scor>
+    <Statistici>
+      <CartonaseEchipa1>1</CartonaseEchipa1>
+      <CartonaseEchipa2>0</CartonaseEchipa2>
+      <CornereEchipa1>0</CornereEchipa1>
+      <CornereEchipa2>1</CornereEchipa2>
+      <PenaltyuriEchipa1>1</PenaltyuriEchipa1>
+      <PenaltyuriEchipa2>0</PenaltyuriEchipa2>
+      <SuturiEchipa1>0</SuturiEchipa1>
+      <SuturiEchipa2>1</SuturiEchipa2>
+    </Statistici>
+    <Evenimente>
+      <Eveniment minut="2" tip="Sut pe poarta" echipa="Man. City"></Eveniment>
+      <Eveniment minut="6" tip="Penalty Ratat" echipa="Farul"></Eveniment>
+      <Eveniment minut="15" tip="Cartonas Rosu" echipa="Farul"></Eveniment>
+      <Eveniment minut="36" tip="Fault" echipa="Farul"></Eveniment>
+      <Eveniment minut="68" tip="Gol" echipa="Farul"></Eveniment>
+      <Eveniment minut="90" tip="Corner" echipa="Man. City"></Eveniment>
+    </Evenimente>
+  </Meci>
+  <Meci id="128" status="in_desfasurare">
+    <Data>13-05-2024</Data>
+    <Echipa1>Bayern</Echipa1>
+    <Echipa2>Univ. Craiova</Echipa2>
+    <Descriere>Bayern vs Univ. Craiova. Meci decisiv jucat pe o vreme variabilă. Suprafața de joc este excelentă.</Descriere>
+    <Scor>
+      <GoluriEchipa1>4</GoluriEchipa1>
+      <GoluriEchipa2>1</GoluriEchipa2>
+    </Scor>
+    <Statistici>
+      <CartonaseEchipa1>2</CartonaseEchipa1>
+      <CartonaseEchipa2>0</CartonaseEchipa2>
+      <CornereEchipa1>0</CornereEchipa1>
+      <CornereEchipa2>0</CornereEchipa2>
+      <PenaltyuriEchipa1>3</PenaltyuriEchipa1>
+      <PenaltyuriEchipa2>1</PenaltyuriEchipa2>
+      <SuturiEchipa1>1</SuturiEchipa1>
+      <SuturiEchipa2>0</SuturiEchipa2>
+    </Statistici>
+    <Evenimente>
+      <Eveniment minut="12" tip="Sut pe poarta" echipa="Bayern"></Eveniment>
+      <Eveniment minut="14" tip="Cartonas Galben" echipa="Bayern"></Eveniment>
+      <Eveniment minut="32" tip="Gol" echipa="Bayern"></Eveniment>
+      <Eveniment minut="34" tip="Cartonas Rosu" echipa="Bayern"></Eveniment>
+      <Eveniment minut="35" tip="Gol" echipa="Bayern"></Eveniment>
+      <Eveniment minut="45" tip="Gol" echipa="Univ. Craiova"></Eveniment>
+      <Eveniment minut="47" tip="Penalty Ratat" echipa="Univ. Craiova"></Eveniment>
+      <Eveniment minut="61" tip="Penalty Ratat" echipa="Bayern"></Eveniment>
+      <Eveniment minut="68" tip="Gol (Penalty)" echipa="Bayern"></Eveniment>
+      <Eveniment minut="77" tip="Gol (Penalty)" echipa="Bayern"></Eveniment>
+    </Evenimente>
+  </Meci>
+  <Meci id="129" status="in_desfasurare">
+    <Data>02-05-2024</Data>
+    <Echipa1>PSG</Echipa1>
+    <Echipa2>Petrolul</Echipa2>
+    <Descriere>PSG vs Petrolul. Meci decisiv jucat pe o vreme variabilă. Suprafața de joc este excelentă.</Descriere>
+    <Scor>
+      <GoluriEchipa1>1</GoluriEchipa1>
+      <GoluriEchipa2>0</GoluriEchipa2>
+    </Scor>
+    <Statistici>
+      <CartonaseEchipa1>2</CartonaseEchipa1>
+      <CartonaseEchipa2>0</CartonaseEchipa2>
+      <CornereEchipa1>0</CornereEchipa1>
+      <CornereEchipa2>1</CornereEchipa2>
+      <PenaltyuriEchipa1>2</PenaltyuriEchipa1>
+      <PenaltyuriEchipa2>0</PenaltyuriEchipa2>
+      <SuturiEchipa1>0</SuturiEchipa1>
+      <SuturiEchipa2>0</SuturiEchipa2>
+    </Statistici>
+    <Evenimente>
+      <Eveniment minut="10" tip="Gol (Penalty)" echipa="PSG"></Eveniment>
+      <Eveniment minut="46" tip="Corner" echipa="Petrolul"></Eveniment>
+      <Eveniment minut="47" tip="Cartonas Rosu" echipa="PSG"></Eveniment>
+      <Eveniment minut="65" tip="Cartonas Rosu" echipa="PSG"></Eveniment>
+      <Eveniment minut="88" tip="Penalty Ratat" echipa="PSG"></Eveniment>
+    </Evenimente>
+  </Meci>
+  <Meci id="130" status="in_desfasurare">
+    <Data>01-05-2024</Data>
+    <Echipa1>Bayern</Echipa1>
+    <Echipa2>Univ. Craiova</Echipa2>
+    <Descriere>Bayern vs Univ. Craiova. Meci decisiv jucat pe o vreme variabilă. Suprafața de joc este excelentă.</Descriere>
+    <Scor>
+      <GoluriEchipa1>1</GoluriEchipa1>
+      <GoluriEchipa2>0</GoluriEchipa2>
+    </Scor>
+    <Statistici>
+      <CartonaseEchipa1>0</CartonaseEchipa1>
+      <CartonaseEchipa2>3</CartonaseEchipa2>
+      <CornereEchipa1>1</CornereEchipa1>
+      <CornereEchipa2>0</CornereEchipa2>
+      <PenaltyuriEchipa1>1</PenaltyuriEchipa1>
+      <PenaltyuriEchipa2>1</PenaltyuriEchipa2>
+      <SuturiEchipa1>1</SuturiEchipa1>
+      <SuturiEchipa2>0</SuturiEchipa2>
+    </Statistici>
+    <Evenimente>
+      <Eveniment minut="2" tip="Gol (Penalty)" echipa="Bayern"></Eveniment>
+      <Eveniment minut="5" tip="Corner" echipa="Bayern"></Eveniment>
+      <Eveniment minut="5" tip="Sut pe poarta" echipa="Bayern"></Eveniment>
+      <Eveniment minut="42" tip="Cartonas Rosu" echipa="Univ. Craiova"></Eveniment>
+      <Eveniment minut="78" tip="Cartonas Rosu" echipa="Univ. Craiova"></Eveniment>
+      <Eveniment minut="82" tip="Penalty Ratat" echipa="Univ. Craiova"></Eveniment>
+      <Eveniment minut="89" tip="Cartonas Rosu" echipa="Univ. Craiova"></Eveniment>
+    </Evenimente>
+  </Meci>
+  <Meci id="131" status="in_desfasurare">
+    <Data>16-05-2024</Data>
+    <Echipa1>Univ. Craiova</Echipa1>
+    <Echipa2>PSG</Echipa2>
+    <Descriere>Univ. Craiova vs PSG. Meci decisiv jucat pe o vreme variabilă. Suprafața de joc este excelentă.</Descriere>
+    <Scor>
+      <GoluriEchipa1>1</GoluriEchipa1>
+      <GoluriEchipa2>0</GoluriEchipa2>
+    </Scor>
+    <Statistici>
+      <CartonaseEchipa1>3</CartonaseEchipa1>
+      <CartonaseEchipa2>1</CartonaseEchipa2>
+      <CornereEchipa1>1</CornereEchipa1>
+      <CornereEchipa2>0</CornereEchipa2>
+      <PenaltyuriEchipa1>1</PenaltyuriEchipa1>
+      <PenaltyuriEchipa2>0</PenaltyuriEchipa2>
+      <SuturiEchipa1>0</SuturiEchipa1>
+      <SuturiEchipa2>0</SuturiEchipa2>
+    </Statistici>
+    <Evenimente>
+      <Eveniment minut="11" tip="Cartonas Galben" echipa="Univ. Craiova"></Eveniment>
+      <Eveniment minut="46" tip="Cartonas Galben" echipa="Univ. Craiova"></Eveniment>
+      <Eveniment minut="51" tip="Gol (Penalty)" echipa="Univ. Craiova"></Eveniment>
+      <Eveniment minut="68" tip="Cartonas Galben" echipa="PSG"></Eveniment>
+      <Eveniment minut="73" tip="Corner" echipa="Univ. Craiova"></Eveniment>
+      <Eveniment minut="75" tip="Cartonas Rosu" echipa="Univ. Craiova"></Eveniment>
+    </Evenimente>
+  </Meci>
+  <Meci id="132" status="in_desfasurare">
+    <Data>16-05-2024</Data>
+    <Echipa1>Dinamo</Echipa1>
+    <Echipa2>Man. City</Echipa2>
+    <Descriere>Dinamo vs Man. City. Meci decisiv jucat pe o vreme variabilă. Suprafața de joc este excelentă.</Descriere>
+    <Scor>
+      <GoluriEchipa1>1</GoluriEchipa1>
+      <GoluriEchipa2>0</GoluriEchipa2>
+    </Scor>
+    <Statistici>
+      <CartonaseEchipa1>1</CartonaseEchipa1>
+      <CartonaseEchipa2>1</CartonaseEchipa2>
+      <CornereEchipa1>0</CornereEchipa1>
+      <CornereEchipa2>0</CornereEchipa2>
+      <PenaltyuriEchipa1>0</PenaltyuriEchipa1>
+      <PenaltyuriEchipa2>0</PenaltyuriEchipa2>
+      <SuturiEchipa1>0</SuturiEchipa1>
+      <SuturiEchipa2>0</SuturiEchipa2>
+    </Statistici>
+    <Evenimente>
+      <Eveniment minut="15" tip="Cartonas Galben" echipa="Man. City"></Eveniment>
+      <Eveniment minut="25" tip="Fault" echipa="Man. City"></Eveniment>
+      <Eveniment minut="35" tip="Cartonas Galben" echipa="Dinamo"></Eveniment>
+      <Eveniment minut="54" tip="Fault" echipa="Dinamo"></Eveniment>
+      <Eveniment minut="56" tip="Fault" echipa="Dinamo"></Eveniment>
+      <Eveniment minut="56" tip="Fault" echipa="Man. City"></Eveniment>
+      <Eveniment minut="59" tip="Gol" echipa="Dinamo"></Eveniment>
+      <Eveniment minut="65" tip="Fault" echipa="Dinamo"></Eveniment>
+    </Evenimente>
+  </Meci>
+  <Meci id="133" status="in_desfasurare">
+    <Data>13-05-2024</Data>
+    <Echipa1>Man. City</Echipa1>
+    <Echipa2>Dinamo</Echipa2>
+    <Descriere>Man. City vs Dinamo. Meci decisiv jucat pe o vreme variabilă. Suprafața de joc este excelentă.</Descriere>
+    <Scor>
+      <GoluriEchipa1>1</GoluriEchipa1>
+      <GoluriEchipa2>1</GoluriEchipa2>
+    </Scor>
+    <Statistici>
+      <CartonaseEchipa1>0</CartonaseEchipa1>
+      <CartonaseEchipa2>1</CartonaseEchipa2>
+      <CornereEchipa1>1</CornereEchipa1>
+      <CornereEchipa2>1</CornereEchipa2>
+      <PenaltyuriEchipa1>0</PenaltyuriEchipa1>
+      <PenaltyuriEchipa2>0</PenaltyuriEchipa2>
+      <SuturiEchipa1>0</SuturiEchipa1>
+      <SuturiEchipa2>1</SuturiEchipa2>
+    </Statistici>
+    <Evenimente>
+      <Eveniment minut="29" tip="Gol" echipa="Dinamo"></Eveniment>
+      <Eveniment minut="30" tip="Sut pe poarta" echipa="Dinamo"></Eveniment>
+      <Eveniment minut="55" tip="Gol" echipa="Man. City"></Eveniment>
+      <Eveniment minut="56" tip="Corner" echipa="Man. City"></Eveniment>
+      <Eveniment minut="79" tip="Cartonas Rosu" echipa="Dinamo"></Eveniment>
+      <Eveniment minut="88" tip="Corner" echipa="Dinamo"></Eveniment>
+    </Evenimente>
+  </Meci>
+  <Meci id="134" status="in_desfasurare">
+    <Data>09-05-2024</Data>
+    <Echipa1>Real Madrid</Echipa1>
+    <Echipa2>Inter</Echipa2>
+    <Descriere>Real Madrid vs Inter. Meci decisiv jucat pe o vreme variabilă. Suprafața de joc este excelentă.</Descriere>
+    <Scor>
+      <GoluriEchipa1>1</GoluriEchipa1>
+      <GoluriEchipa2>0</GoluriEchipa2>
+    </Scor>
+    <Statistici>
+      <CartonaseEchipa1>1</CartonaseEchipa1>
+      <CartonaseEchipa2>1</CartonaseEchipa2>
+      <CornereEchipa1>1</CornereEchipa1>
+      <CornereEchipa2>0</CornereEchipa2>
+      <PenaltyuriEchipa1>1</PenaltyuriEchipa1>
+      <PenaltyuriEchipa2>2</PenaltyuriEchipa2>
+      <SuturiEchipa1>1</SuturiEchipa1>
+      <SuturiEchipa2>1</SuturiEchipa2>
+    </Statistici>
+    <Evenimente>
+      <Eveniment minut="25" tip="Cartonas Galben" echipa="Inter"></Eveniment>
+      <Eveniment minut="25" tip="Fault" echipa="Real Madrid"></Eveniment>
+      <Eveniment minut="28" tip="Sut pe poarta" echipa="Inter"></Eveniment>
+      <Eveniment minut="46" tip="Penalty Ratat" echipa="Inter"></Eveniment>
+      <Eveniment minut="49" tip="Cartonas Rosu" echipa="Real Madrid"></Eveniment>
+      <Eveniment minut="54" tip="Sut pe poarta" echipa="Real Madrid"></Eveniment>
+      <Eveniment minut="69" tip="Gol (Penalty)" echipa="Real Madrid"></Eveniment>
+      <Eveniment minut="71" tip="Penalty Ratat" echipa="Inter"></Eveniment>
+      <Eveniment minut="78" tip="Corner" echipa="Real Madrid"></Eveniment>
+    </Evenimente>
+  </Meci>
+  <Meci id="135" status="in_desfasurare">
+    <Data>02-05-2024</Data>
+    <Echipa1>Barcelona</Echipa1>
+    <Echipa2>UTA Arad</Echipa2>
+    <Descriere>Barcelona vs UTA Arad. Meci decisiv jucat pe o vreme variabilă. Suprafața de joc este excelentă.</Descriere>
+    <Scor>
+      <GoluriEchipa1>2</GoluriEchipa1>
+      <GoluriEchipa2>1</GoluriEchipa2>
+    </Scor>
+    <Statistici>
+      <CartonaseEchipa1>1</CartonaseEchipa1>
+      <CartonaseEchipa2>0</CartonaseEchipa2>
+      <CornereEchipa1>0</CornereEchipa1>
+      <CornereEchipa2>1</CornereEchipa2>
+      <PenaltyuriEchipa1>1</PenaltyuriEchipa1>
+      <PenaltyuriEchipa2>3</PenaltyuriEchipa2>
+      <SuturiEchipa1>1</SuturiEchipa1>
+      <SuturiEchipa2>0</SuturiEchipa2>
+    </Statistici>
+    <Evenimente>
+      <Eveniment minut="1" tip="Penalty Ratat" echipa="UTA Arad"></Eveniment>
+      <Eveniment minut="1" tip="Penalty Ratat" echipa="UTA Arad"></Eveniment>
+      <Eveniment minut="5" tip="Sut pe poarta" echipa="Barcelona"></Eveniment>
+      <Eveniment minut="9" tip="Cartonas Galben" echipa="Barcelona"></Eveniment>
+      <Eveniment minut="16" tip="Fault" echipa="Barcelona"></Eveniment>
+      <Eveniment minut="36" tip="Gol" echipa="Barcelona"></Eveniment>
+      <Eveniment minut="45" tip="Gol (Penalty)" echipa="UTA Arad"></Eveniment>
+      <Eveniment minut="47" tip="Penalty Ratat" echipa="Barcelona"></Eveniment>
+      <Eveniment minut="60" tip="Gol" echipa="Barcelona"></Eveniment>
+      <Eveniment minut="63" tip="Fault" echipa="UTA Arad"></Eveniment>
+      <Eveniment minut="85" tip="Corner" echipa="UTA Arad"></Eveniment>
+      <Eveniment minut="90" tip="Fault" echipa="Barcelona"></Eveniment>
+    </Evenimente>
+  </Meci>
+  <Meci id="136" status="in_desfasurare">
+    <Data>16-05-2024</Data>
+    <Echipa1>UTA Arad</Echipa1>
+    <Echipa2>CFR Cluj</Echipa2>
+    <Descriere>UTA Arad vs CFR Cluj. Meci decisiv jucat pe o vreme variabilă. Suprafața de joc este excelentă.</Descriere>
+    <Scor>
+      <GoluriEchipa1>0</GoluriEchipa1>
+      <GoluriEchipa2>0</GoluriEchipa2>
+    </Scor>
+    <Statistici>
+      <CartonaseEchipa1>1</CartonaseEchipa1>
+      <CartonaseEchipa2>1</CartonaseEchipa2>
+      <CornereEchipa1>1</CornereEchipa1>
+      <CornereEchipa2>0</CornereEchipa2>
+      <PenaltyuriEchipa1>1</PenaltyuriEchipa1>
+      <PenaltyuriEchipa2>0</PenaltyuriEchipa2>
+      <SuturiEchipa1>1</SuturiEchipa1>
+      <SuturiEchipa2>0</SuturiEchipa2>
+    </Statistici>
+    <Evenimente>
+      <Eveniment minut="3" tip="Corner" echipa="UTA Arad"></Eveniment>
+      <Eveniment minut="6" tip="Fault" echipa="CFR Cluj"></Eveniment>
+      <Eveniment minut="64" tip="Cartonas Galben" echipa="UTA Arad"></Eveniment>
+      <Eveniment minut="77" tip="Fault" echipa="UTA Arad"></Eveniment>
+      <Eveniment minut="86" tip="Sut pe poarta" echipa="UTA Arad"></Eveniment>
+      <Eveniment minut="87" tip="Penalty Ratat" echipa="UTA Arad"></Eveniment>
+      <Eveniment minut="87" tip="Cartonas Rosu" echipa="CFR Cluj"></Eveniment>
+    </Evenimente>
+  </Meci>
+  <Meci id="137" status="in_desfasurare">
+    <Data>06-05-2024</Data>
+    <Echipa1>Dortmund</Echipa1>
+    <Echipa2>Oțelul</Echipa2>
+    <Descriere>Dortmund vs Oțelul. Meci decisiv jucat pe o vreme variabilă. Suprafața de joc este excelentă.</Descriere>
+    <Scor>
+      <GoluriEchipa1>0</GoluriEchipa1>
+      <GoluriEchipa2>1</GoluriEchipa2>
+    </Scor>
+    <Statistici>
+      <CartonaseEchipa1>1</CartonaseEchipa1>
+      <CartonaseEchipa2>2</CartonaseEchipa2>
+      <CornereEchipa1>1</CornereEchipa1>
+      <CornereEchipa2>1</CornereEchipa2>
+      <PenaltyuriEchipa1>1</PenaltyuriEchipa1>
+      <PenaltyuriEchipa2>0</PenaltyuriEchipa2>
+      <SuturiEchipa1>0</SuturiEchipa1>
+      <SuturiEchipa2>2</SuturiEchipa2>
+    </Statistici>
+    <Evenimente>
+      <Eveniment minut="18" tip="Gol" echipa="Oțelul"></Eveniment>
+      <Eveniment minut="42" tip="Corner" echipa="Oțelul"></Eveniment>
+      <Eveniment minut="52" tip="Cartonas Galben" echipa="Dortmund"></Eveniment>
+      <Eveniment minut="54" tip="Sut pe poarta" echipa="Oțelul"></Eveniment>
+      <Eveniment minut="56" tip="Penalty Ratat" echipa="Dortmund"></Eveniment>
+      <Eveniment minut="59" tip="Cartonas Rosu" echipa="Oțelul"></Eveniment>
+      <Eveniment minut="66" tip="Sut pe poarta" echipa="Oțelul"></Eveniment>
+      <Eveniment minut="69" tip="Corner" echipa="Dortmund"></Eveniment>
+      <Eveniment minut="86" tip="Cartonas Rosu" echipa="Oțelul"></Eveniment>
+    </Evenimente>
+  </Meci>
+  <Meci id="138" status="in_desfasurare">
+    <Data>09-05-2024</Data>
+    <Echipa1>UTA Arad</Echipa1>
+    <Echipa2>Petrolul</Echipa2>
+    <Descriere>UTA Arad vs Petrolul. Meci decisiv jucat pe o vreme variabilă. Suprafața de joc este excelentă.</Descriere>
+    <Scor>
+      <GoluriEchipa1>3</GoluriEchipa1>
+      <GoluriEchipa2>1</GoluriEchipa2>
+    </Scor>
+    <Statistici>
+      <CartonaseEchipa1>0</CartonaseEchipa1>
+      <CartonaseEchipa2>1</CartonaseEchipa2>
+      <CornereEchipa1>1</CornereEchipa1>
+      <CornereEchipa2>1</CornereEchipa2>
+      <PenaltyuriEchipa1>3</PenaltyuriEchipa1>
+      <PenaltyuriEchipa2>1</PenaltyuriEchipa2>
+      <SuturiEchipa1>0</SuturiEchipa1>
+      <SuturiEchipa2>1</SuturiEchipa2>
+    </Statistici>
+    <Evenimente>
+      <Eveniment minut="19" tip="Sut pe poarta" echipa="Petrolul"></Eveniment>
+      <Eveniment minut="25" tip="Fault" echipa="Petrolul"></Eveniment>
+      <Eveniment minut="28" tip="Gol" echipa="UTA Arad"></Eveniment>
+      <Eveniment minut="53" tip="Corner" echipa="UTA Arad"></Eveniment>
+      <Eveniment minut="56" tip="Corner" echipa="Petrolul"></Eveniment>
+      <Eveniment minut="65" tip="Gol (Penalty)" echipa="UTA Arad"></Eveniment>
+      <Eveniment minut="67" tip="Cartonas Galben" echipa="Petrolul"></Eveniment>
+      <Eveniment minut="68" tip="Gol (Penalty)" echipa="Petrolul"></Eveniment>
+      <Eveniment minut="78" tip="Gol (Penalty)" echipa="UTA Arad"></Eveniment>
+      <Eveniment minut="87" tip="Penalty Ratat" echipa="UTA Arad"></Eveniment>
+    </Evenimente>
+  </Meci>
+  <Meci id="139" status="in_desfasurare">
+    <Data>14-05-2024</Data>
+    <Echipa1>Milan</Echipa1>
+    <Echipa2>CFR Cluj</Echipa2>
+    <Descriere>Milan vs CFR Cluj. Meci decisiv jucat pe o vreme variabilă. Suprafața de joc este excelentă.</Descriere>
+    <Scor>
+      <GoluriEchipa1>1</GoluriEchipa1>
+      <GoluriEchipa2>2</GoluriEchipa2>
+    </Scor>
+    <Statistici>
+      <CartonaseEchipa1>0</CartonaseEchipa1>
+      <CartonaseEchipa2>1</CartonaseEchipa2>
+      <CornereEchipa1>0</CornereEchipa1>
+      <CornereEchipa2>0</CornereEchipa2>
+      <PenaltyuriEchipa1>0</PenaltyuriEchipa1>
+      <PenaltyuriEchipa2>1</PenaltyuriEchipa2>
+      <SuturiEchipa1>0</SuturiEchipa1>
+      <SuturiEchipa2>0</SuturiEchipa2>
+    </Statistici>
+    <Evenimente>
+      <Eveniment minut="19" tip="Cartonas Rosu" echipa="CFR Cluj"></Eveniment>
+      <Eveniment minut="32" tip="Gol" echipa="CFR Cluj"></Eveniment>
+      <Eveniment minut="47" tip="Gol (Penalty)" echipa="CFR Cluj"></Eveniment>
+      <Eveniment minut="47" tip="Gol" echipa="Milan"></Eveniment>
+      <Eveniment minut="50" tip="Fault" echipa="CFR Cluj"></Eveniment>
+    </Evenimente>
+  </Meci>
+  <Meci id="140" status="in_desfasurare">
+    <Data>18-05-2024</Data>
+    <Echipa1>Hermannstadt</Echipa1>
+    <Echipa2>Univ. Craiova</Echipa2>
+    <Descriere>Hermannstadt vs Univ. Craiova. Meci decisiv jucat pe o vreme variabilă. Suprafața de joc este excelentă.</Descriere>
+    <Scor>
+      <GoluriEchipa1>2</GoluriEchipa1>
+      <GoluriEchipa2>1</GoluriEchipa2>
+    </Scor>
+    <Statistici>
+      <CartonaseEchipa1>0</CartonaseEchipa1>
+      <CartonaseEchipa2>3</CartonaseEchipa2>
+      <CornereEchipa1>0</CornereEchipa1>
+      <CornereEchipa2>2</CornereEchipa2>
+      <PenaltyuriEchipa1>2</PenaltyuriEchipa1>
+      <PenaltyuriEchipa2>0</PenaltyuriEchipa2>
+      <SuturiEchipa1>1</SuturiEchipa1>
+      <SuturiEchipa2>0</SuturiEchipa2>
+    </Statistici>
+    <Evenimente>
+      <Eveniment minut="8" tip="Gol (Penalty)" echipa="Hermannstadt"></Eveniment>
+      <Eveniment minut="13" tip="Cartonas Galben" echipa="Univ. Craiova"></Eveniment>
+      <Eveniment minut="46" tip="Gol" echipa="Hermannstadt"></Eveniment>
+      <Eveniment minut="48" tip="Gol" echipa="Univ. Craiova"></Eveniment>
+      <Eveniment minut="54" tip="Sut pe poarta" echipa="Hermannstadt"></Eveniment>
+      <Eveniment minut="55" tip="Penalty Ratat" echipa="Hermannstadt"></Eveniment>
+      <Eveniment minut="56" tip="Fault" echipa="Univ. Craiova"></Eveniment>
+      <Eveniment minut="58" tip="Cartonas Galben" echipa="Univ. Craiova"></Eveniment>
+      <Eveniment minut="67" tip="Corner" echipa="Univ. Craiova"></Eveniment>
+      <Eveniment minut="70" tip="Corner" echipa="Univ. Craiova"></Eveniment>
+      <Eveniment minut="72" tip="Cartonas Galben" echipa="Univ. Craiova"></Eveniment>
+    </Evenimente>
+  </Meci>
+  <Meci id="141" status="in_desfasurare">
+    <Data>25-05-2024</Data>
+    <Echipa1>Petrolul</Echipa1>
+    <Echipa2>Bayern</Echipa2>
+    <Descriere>Petrolul vs Bayern. Meci decisiv jucat pe o vreme variabilă. Suprafața de joc este excelentă.</Descriere>
+    <Scor>
+      <GoluriEchipa1>0</GoluriEchipa1>
+      <GoluriEchipa2>0</GoluriEchipa2>
+    </Scor>
+    <Statistici>
+      <CartonaseEchipa1>2</CartonaseEchipa1>
+      <CartonaseEchipa2>0</CartonaseEchipa2>
+      <CornereEchipa1>0</CornereEchipa1>
+      <CornereEchipa2>0</CornereEchipa2>
+      <PenaltyuriEchipa1>0</PenaltyuriEchipa1>
+      <PenaltyuriEchipa2>1</PenaltyuriEchipa2>
+      <SuturiEchipa1>1</SuturiEchipa1>
+      <SuturiEchipa2>0</SuturiEchipa2>
+    </Statistici>
+    <Evenimente>
+      <Eveniment minut="17" tip="Sut pe poarta" echipa="Petrolul"></Eveniment>
+      <Eveniment minut="32" tip="Fault" echipa="Petrolul"></Eveniment>
+      <Eveniment minut="36" tip="Fault" echipa="Bayern"></Eveniment>
+      <Eveniment minut="38" tip="Fault" echipa="Bayern"></Eveniment>
+      <Eveniment minut="56" tip="Penalty Ratat" echipa="Bayern"></Eveniment>
+      <Eveniment minut="69" tip="Cartonas Galben" echipa="Petrolul"></Eveniment>
+      <Eveniment minut="71" tip="Cartonas Galben" echipa="Petrolul"></Eveniment>
+    </Evenimente>
+  </Meci>
+  <Meci id="142" status="in_desfasurare">
+    <Data>26-05-2024</Data>
+    <Echipa1>CFR Cluj</Echipa1>
+    <Echipa2>PSG</Echipa2>
+    <Descriere>CFR Cluj vs PSG. Meci decisiv jucat pe o vreme variabilă. Suprafața de joc este excelentă.</Descriere>
+    <Scor>
+      <GoluriEchipa1>0</GoluriEchipa1>
+      <GoluriEchipa2>2</GoluriEchipa2>
+    </Scor>
+    <Statistici>
+      <CartonaseEchipa1>3</CartonaseEchipa1>
+      <CartonaseEchipa2>1</CartonaseEchipa2>
+      <CornereEchipa1>0</CornereEchipa1>
+      <CornereEchipa2>1</CornereEchipa2>
+      <PenaltyuriEchipa1>0</PenaltyuriEchipa1>
+      <PenaltyuriEchipa2>2</PenaltyuriEchipa2>
+      <SuturiEchipa1>0</SuturiEchipa1>
+      <SuturiEchipa2>1</SuturiEchipa2>
+    </Statistici>
+    <Evenimente>
+      <Eveniment minut="6" tip="Fault" echipa="CFR Cluj"></Eveniment>
+      <Eveniment minut="9" tip="Fault" echipa="CFR Cluj"></Eveniment>
+      <Eveniment minut="18" tip="Cartonas Galben" echipa="CFR Cluj"></Eveniment>
+      <Eveniment minut="23" tip="Cartonas Galben" echipa="CFR Cluj"></Eveniment>
+      <Eveniment minut="39" tip="Gol (Penalty)" echipa="PSG"></Eveniment>
+      <Eveniment minut="57" tip="Corner" echipa="PSG"></Eveniment>
+      <Eveniment minut="65" tip="Cartonas Galben" echipa="CFR Cluj"></Eveniment>
+      <Eveniment minut="68" tip="Sut pe poarta" echipa="PSG"></Eveniment>
+      <Eveniment minut="74" tip="Penalty Ratat" echipa="PSG"></Eveniment>
+      <Eveniment minut="83" tip="Gol" echipa="PSG"></Eveniment>
+      <Eveniment minut="85" tip="Fault" echipa="PSG"></Eveniment>
+      <Eveniment minut="86" tip="Cartonas Rosu" echipa="PSG"></Eveniment>
+    </Evenimente>
+  </Meci>
+  <Meci id="143" status="in_desfasurare">
+    <Data>09-05-2024</Data>
+    <Echipa1>CFR Cluj</Echipa1>
+    <Echipa2>Hermannstadt</Echipa2>
+    <Descriere>CFR Cluj vs Hermannstadt. Meci decisiv jucat pe o vreme variabilă. Suprafața de joc este excelentă.</Descriere>
+    <Scor>
+      <GoluriEchipa1>1</GoluriEchipa1>
+      <GoluriEchipa2>0</GoluriEchipa2>
+    </Scor>
+    <Statistici>
+      <CartonaseEchipa1>0</CartonaseEchipa1>
+      <CartonaseEchipa2>2</CartonaseEchipa2>
+      <CornereEchipa1>2</CornereEchipa1>
+      <CornereEchipa2>0</CornereEchipa2>
+      <PenaltyuriEchipa1>2</PenaltyuriEchipa1>
+      <PenaltyuriEchipa2>0</PenaltyuriEchipa2>
+      <SuturiEchipa1>0</SuturiEchipa1>
+      <SuturiEchipa2>0</SuturiEchipa2>
+    </Statistici>
+    <Evenimente>
+      <Eveniment minut="2" tip="Penalty Ratat" echipa="CFR Cluj"></Eveniment>
+      <Eveniment minut="7" tip="Gol (Penalty)" echipa="CFR Cluj"></Eveniment>
+      <Eveniment minut="20" tip="Cartonas Galben" echipa="Hermannstadt"></Eveniment>
+      <Eveniment minut="69" tip="Corner" echipa="CFR Cluj"></Eveniment>
+      <Eveniment minut="76" tip="Cartonas Rosu" echipa="Hermannstadt"></Eveniment>
+      <Eveniment minut="80" tip="Corner" echipa="CFR Cluj"></Eveniment>
+    </Evenimente>
+  </Meci>
+  <Meci id="144" status="in_desfasurare">
+    <Data>05-05-2024</Data>
+    <Echipa1>Liverpool</Echipa1>
+    <Echipa2>Univ. Craiova</Echipa2>
+    <Descriere>Liverpool vs Univ. Craiova. Meci decisiv jucat pe o vreme variabilă. Suprafața de joc este excelentă.</Descriere>
+    <Scor>
+      <GoluriEchipa1>1</GoluriEchipa1>
+      <GoluriEchipa2>1</GoluriEchipa2>
+    </Scor>
+    <Statistici>
+      <CartonaseEchipa1>1</CartonaseEchipa1>
+      <CartonaseEchipa2>0</CartonaseEchipa2>
+      <CornereEchipa1>0</CornereEchipa1>
+      <CornereEchipa2>0</CornereEchipa2>
+      <PenaltyuriEchipa1>0</PenaltyuriEchipa1>
+      <PenaltyuriEchipa2>2</PenaltyuriEchipa2>
+      <SuturiEchipa1>1</SuturiEchipa1>
+      <SuturiEchipa2>0</SuturiEchipa2>
+    </Statistici>
+    <Evenimente>
+      <Eveniment minut="13" tip="Sut pe poarta" echipa="Liverpool"></Eveniment>
+      <Eveniment minut="42" tip="Cartonas Galben" echipa="Liverpool"></Eveniment>
+      <Eveniment minut="42" tip="Gol" echipa="Liverpool"></Eveniment>
+      <Eveniment minut="71" tip="Penalty Ratat" echipa="Univ. Craiova"></Eveniment>
+      <Eveniment minut="73" tip="Gol (Penalty)" echipa="Univ. Craiova"></Eveniment>
+      <Eveniment minut="74" tip="Fault" echipa="Liverpool"></Eveniment>
+    </Evenimente>
+  </Meci>
+  <Meci id="145" status="in_desfasurare">
+    <Data>03-05-2024</Data>
+    <Echipa1>PSG</Echipa1>
+    <Echipa2>Dinamo</Echipa2>
+    <Descriere>PSG vs Dinamo. Meci decisiv jucat pe o vreme variabilă. Suprafața de joc este excelentă.</Descriere>
+    <Scor>
+      <GoluriEchipa1>0</GoluriEchipa1>
+      <GoluriEchipa2>1</GoluriEchipa2>
+    </Scor>
+    <Statistici>
+      <CartonaseEchipa1>2</CartonaseEchipa1>
+      <CartonaseEchipa2>3</CartonaseEchipa2>
+      <CornereEchipa1>0</CornereEchipa1>
+      <CornereEchipa2>1</CornereEchipa2>
+      <PenaltyuriEchipa1>1</PenaltyuriEchipa1>
+      <PenaltyuriEchipa2>1</PenaltyuriEchipa2>
+      <SuturiEchipa1>1</SuturiEchipa1>
+      <SuturiEchipa2>0</SuturiEchipa2>
+    </Statistici>
+    <Evenimente>
+      <Eveniment minut="2" tip="Penalty Ratat" echipa="PSG"></Eveniment>
+      <Eveniment minut="18" tip="Cartonas Rosu" echipa="Dinamo"></Eveniment>
+      <Eveniment minut="21" tip="Cartonas Rosu" echipa="Dinamo"></Eveniment>
+      <Eveniment minut="26" tip="Gol" echipa="Dinamo"></Eveniment>
+      <Eveniment minut="41" tip="Penalty Ratat" echipa="Dinamo"></Eveniment>
+      <Eveniment minut="59" tip="Cartonas Galben" echipa="PSG"></Eveniment>
+      <Eveniment minut="60" tip="Fault" echipa="PSG"></Eveniment>
+      <Eveniment minut="62" tip="Cartonas Rosu" echipa="Dinamo"></Eveniment>
+      <Eveniment minut="70" tip="Cartonas Rosu" echipa="PSG"></Eveniment>
+      <Eveniment minut="71" tip="Corner" echipa="Dinamo"></Eveniment>
+      <Eveniment minut="75" tip="Sut pe poarta" echipa="PSG"></Eveniment>
+    </Evenimente>
+  </Meci>
+  <Meci id="146" status="in_desfasurare">
+    <Data>04-05-2024</Data>
+    <Echipa1>Farul</Echipa1>
+    <Echipa2>Oțelul</Echipa2>
+    <Descriere>Farul vs Oțelul. Meci decisiv jucat pe o vreme variabilă. Suprafața de joc este excelentă.</Descriere>
+    <Scor>
+      <GoluriEchipa1>3</GoluriEchipa1>
+      <GoluriEchipa2>1</GoluriEchipa2>
+    </Scor>
+    <Statistici>
+      <CartonaseEchipa1>0</CartonaseEchipa1>
+      <CartonaseEchipa2>0</CartonaseEchipa2>
+      <CornereEchipa1>3</CornereEchipa1>
+      <CornereEchipa2>0</CornereEchipa2>
+      <PenaltyuriEchipa1>3</PenaltyuriEchipa1>
+      <PenaltyuriEchipa2>1</PenaltyuriEchipa2>
+      <SuturiEchipa1>1</SuturiEchipa1>
+      <SuturiEchipa2>0</SuturiEchipa2>
+    </Statistici>
+    <Evenimente>
+      <Eveniment minut="4" tip="Penalty Ratat" echipa="Farul"></Eveniment>
+      <Eveniment minut="5" tip="Sut pe poarta" echipa="Farul"></Eveniment>
+      <Eveniment minut="19" tip="Gol" echipa="Oțelul"></Eveniment>
+      <Eveniment minut="21" tip="Corner" echipa="Farul"></Eveniment>
+      <Eveniment minut="22" tip="Corner" echipa="Farul"></Eveniment>
+      <Eveniment minut="24" tip="Penalty Ratat" echipa="Oțelul"></Eveniment>
+      <Eveniment minut="38" tip="Fault" echipa="Farul"></Eveniment>
+      <Eveniment minut="61" tip="Gol (Penalty)" echipa="Farul"></Eveniment>
+      <Eveniment minut="61" tip="Gol (Penalty)" echipa="Farul"></Eveniment>
+      <Eveniment minut="74" tip="Corner" echipa="Farul"></Eveniment>
+      <Eveniment minut="79" tip="Fault" echipa="Oțelul"></Eveniment>
+      <Eveniment minut="80" tip="Gol" echipa="Farul"></Eveniment>
+    </Evenimente>
+  </Meci>
+  <Meci id="147" status="in_desfasurare">
+    <Data>01-05-2024</Data>
+    <Echipa1>PSG</Echipa1>
+    <Echipa2>Petrolul</Echipa2>
+    <Descriere>PSG vs Petrolul. Meci decisiv jucat pe o vreme variabilă. Suprafața de joc este excelentă.</Descriere>
+    <Scor>
+      <GoluriEchipa1>0</GoluriEchipa1>
+      <GoluriEchipa2>2</GoluriEchipa2>
+    </Scor>
+    <Statistici>
+      <CartonaseEchipa1>2</CartonaseEchipa1>
+      <CartonaseEchipa2>0</CartonaseEchipa2>
+      <CornereEchipa1>0</CornereEchipa1>
+      <CornereEchipa2>0</CornereEchipa2>
+      <PenaltyuriEchipa1>2</PenaltyuriEchipa1>
+      <PenaltyuriEchipa2>1</PenaltyuriEchipa2>
+      <SuturiEchipa1>0</SuturiEchipa1>
+      <SuturiEchipa2>1</SuturiEchipa2>
+    </Statistici>
+    <Evenimente>
+      <Eveniment minut="6" tip="Gol" echipa="Petrolul"></Eveniment>
+      <Eveniment minut="15" tip="Gol (Penalty)" echipa="Petrolul"></Eveniment>
+      <Eveniment minut="31" tip="Cartonas Galben" echipa="PSG"></Eveniment>
+      <Eveniment minut="44" tip="Penalty Ratat" echipa="PSG"></Eveniment>
+      <Eveniment minut="60" tip="Penalty Ratat" echipa="PSG"></Eveniment>
+      <Eveniment minut="61" tip="Sut pe poarta" echipa="Petrolul"></Eveniment>
+      <Eveniment minut="88" tip="Cartonas Galben" echipa="PSG"></Eveniment>
+    </Evenimente>
+  </Meci>
+  <Meci id="148" status="in_desfasurare">
+    <Data>17-05-2024</Data>
+    <Echipa1>UTA Arad</Echipa1>
+    <Echipa2>Barcelona</Echipa2>
+    <Descriere>UTA Arad vs Barcelona. Meci decisiv jucat pe o vreme variabilă. Suprafața de joc este excelentă.</Descriere>
+    <Scor>
+      <GoluriEchipa1>1</GoluriEchipa1>
+      <GoluriEchipa2>0</GoluriEchipa2>
+    </Scor>
+    <Statistici>
+      <CartonaseEchipa1>1</CartonaseEchipa1>
+      <CartonaseEchipa2>0</CartonaseEchipa2>
+      <CornereEchipa1>0</CornereEchipa1>
+      <CornereEchipa2>0</CornereEchipa2>
+      <PenaltyuriEchipa1>0</PenaltyuriEchipa1>
+      <PenaltyuriEchipa2>1</PenaltyuriEchipa2>
+      <SuturiEchipa1>0</SuturiEchipa1>
+      <SuturiEchipa2>0</SuturiEchipa2>
+    </Statistici>
+    <Evenimente>
+      <Eveniment minut="11" tip="Penalty Ratat" echipa="Barcelona"></Eveniment>
+      <Eveniment minut="22" tip="Fault" echipa="UTA Arad"></Eveniment>
+      <Eveniment minut="64" tip="Fault" echipa="UTA Arad"></Eveniment>
+      <Eveniment minut="75" tip="Gol" echipa="UTA Arad"></Eveniment>
+      <Eveniment minut="78" tip="Cartonas Rosu" echipa="UTA Arad"></Eveniment>
+    </Evenimente>
+  </Meci>
+  <Meci id="149" status="in_desfasurare">
+    <Data>17-05-2024</Data>
+    <Echipa1>Univ. Craiova</Echipa1>
+    <Echipa2>Petrolul</Echipa2>
+    <Descriere>Univ. Craiova vs Petrolul. Meci decisiv jucat pe o vreme variabilă. Suprafața de joc este excelentă.</Descriere>
+    <Scor>
+      <GoluriEchipa1>1</GoluriEchipa1>
+      <GoluriEchipa2>0</GoluriEchipa2>
+    </Scor>
+    <Statistici>
+      <CartonaseEchipa1>3</CartonaseEchipa1>
+      <CartonaseEchipa2>0</CartonaseEchipa2>
+      <CornereEchipa1>0</CornereEchipa1>
+      <CornereEchipa2>1</CornereEchipa2>
+      <PenaltyuriEchipa1>1</PenaltyuriEchipa1>
+      <PenaltyuriEchipa2>2</PenaltyuriEchipa2>
+      <SuturiEchipa1>1</SuturiEchipa1>
+      <SuturiEchipa2>1</SuturiEchipa2>
+    </Statistici>
+    <Evenimente>
+      <Eveniment minut="19" tip="Cartonas Galben" echipa="Univ. Craiova"></Eveniment>
+      <Eveniment minut="19" tip="Cartonas Rosu" echipa="Univ. Craiova"></Eveniment>
+      <Eveniment minut="24" tip="Sut pe poarta" echipa="Univ. Craiova"></Eveniment>
+      <Eveniment minut="35" tip="Penalty Ratat" echipa="Petrolul"></Eveniment>
+      <Eveniment minut="44" tip="Gol (Penalty)" echipa="Univ. Craiova"></Eveniment>
+      <Eveniment minut="64" tip="Sut pe poarta" echipa="Petrolul"></Eveniment>
+      <Eveniment minut="68" tip="Cartonas Galben" echipa="Univ. Craiova"></Eveniment>
+      <Eveniment minut="76" tip="Penalty Ratat" echipa="Petrolul"></Eveniment>
+      <Eveniment minut="83" tip="Corner" echipa="Petrolul"></Eveniment>
+    </Evenimente>
+  </Meci>
+  <Meci id="150" status="in_desfasurare">
+    <Data>14-05-2024</Data>
+    <Echipa1>Liverpool</Echipa1>
+    <Echipa2>Milan</Echipa2>
+    <Descriere>Liverpool vs Milan. Meci decisiv jucat pe o vreme variabilă. Suprafața de joc este excelentă.</Descriere>
+    <Scor>
+      <GoluriEchipa1>1</GoluriEchipa1>
+      <GoluriEchipa2>0</GoluriEchipa2>
+    </Scor>
+    <Statistici>
+      <CartonaseEchipa1>1</CartonaseEchipa1>
+      <CartonaseEchipa2>1</CartonaseEchipa2>
+      <CornereEchipa1>0</CornereEchipa1>
+      <CornereEchipa2>0</CornereEchipa2>
+      <PenaltyuriEchipa1>1</PenaltyuriEchipa1>
+      <PenaltyuriEchipa2>1</PenaltyuriEchipa2>
+      <SuturiEchipa1>1</SuturiEchipa1>
+      <SuturiEchipa2>1</SuturiEchipa2>
+    </Statistici>
+    <Evenimente>
+      <Eveniment minut="1" tip="Fault" echipa="Milan"></Eveniment>
+      <Eveniment minut="1" tip="Cartonas Rosu" echipa="Liverpool"></Eveniment>
+      <Eveniment minut="7" tip="Fault" echipa="Milan"></Eveniment>
+      <Eveniment minut="21" tip="Penalty Ratat" echipa="Milan"></Eveniment>
+      <Eveniment minut="30" tip="Penalty Ratat" echipa="Liverpool"></Eveniment>
+      <Eveniment minut="31" tip="Fault" echipa="Milan"></Eveniment>
+      <Eveniment minut="32" tip="Gol" echipa="Liverpool"></Eveniment>
+      <Eveniment minut="38" tip="Fault" echipa="Liverpool"></Eveniment>
+      <Eveniment minut="44" tip="Sut pe poarta" echipa="Liverpool"></Eveniment>
+      <Eveniment minut="57" tip="Fault" echipa="Liverpool"></Eveniment>
+      <Eveniment minut="60" tip="Cartonas Rosu" echipa="Milan"></Eveniment>
+      <Eveniment minut="87" tip="Sut pe poarta" echipa="Milan"></Eveniment>
+    </Evenimente>
+  </Meci>
+</FeedFotbal>
