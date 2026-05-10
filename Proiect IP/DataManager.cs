@@ -1,9 +1,6 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿using System.Collections.Generic;
 using System.Xml.Linq;
+using Modele;
 
 namespace Proiect_IP
 {
@@ -18,8 +15,8 @@ namespace Proiect_IP
     // ca doar incrementam direct textBox-u de pe form
     internal class DataManager
     {
-        public static List<Modele.Meci> ToateMeciurile { get; set; } =
-            new List<Modele.Meci>();
+        public static List<MeciFotbal> ToateMeciurile { get; set; } =
+            new List<MeciFotbal>();
         public static List<int> Idfavorite = new List<int>();
         public static void IncarcaMeciuriDinXML(string caleFisier)
         {
@@ -27,7 +24,7 @@ namespace Proiect_IP
             XDocument doc = XDocument.Load(caleFisier);
             foreach (XElement meciElement in doc.Descendants("Meci"))
             {
-                Modele.Meci m = new Modele.Meci();
+                MeciFotbal m = new MeciFotbal();
                 m.Id = int.Parse(meciElement.Attribute("id").Value);
                 m.Data = meciElement.Element("Data").Value;
                 m.Echipa1 = meciElement.Element("Echipa1").Value;
@@ -36,7 +33,7 @@ namespace Proiect_IP
                 foreach (XElement evElement in meciElement.Descendants(
                     "Eveniment"))
                 {
-                    m.EvenimenteleMeciului.Add(new Modele.Eveniment
+                    m.EvenimenteleMeciului.Add(new Eveniment
                     {
                         Minut = int.Parse(
                             evElement.Attribute("minut").Value),

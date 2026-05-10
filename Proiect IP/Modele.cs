@@ -1,108 +1,140 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿using System.Collections.Generic;
 
-namespace Proiect_IP
+namespace Modele
 {
-    public class Modele
+    // IMeciObserver e subscriber
+    public interface IMeciObserver
     {
-        // IMeciObserver e subscriber
-        public interface IMeciObserver
+        void ActualizeazaStatistici(IStatisticiMeci statistici);
+    }
+
+    public class Eveniment
+    {
+        public int Minut { get; set; }
+        public string Tip { get; set; }
+        public string Echipa { get; set; }
+    }
+
+    public interface IStatisticiMeci { 
+        int ScorEchipa1 { get; }
+        int ScorEchipa2 { get; }
+    }
+
+    // asa e mai usor de modificat pt tenis sau baschet
+    public class StatisticiMeciFotbal: IStatisticiMeci
+    {
+        public int GoluriEchipa1, GoluriEchipa2;
+        public int CartonaseEchipa1, CartonaseEchipa2;
+        public int CornereEchipa1, CornereEchipa2;
+        public int PenaltyuriEchipa1, PenaltyuriEchipa2;
+        public int SuturiEchipa1, SuturiEchipa2;
+        public int ScorEchipa1 => GoluriEchipa1;
+        public int ScorEchipa2 => GoluriEchipa2;
+    }
+
+    public class StatisticiMeciHandbal: IStatisticiMeci
+    {
+        public int GoluriEchipa1, GoluriEchipa2;
+        public int CartonaseEchipa1, CartonaseEchipa2;
+
+        // la handbal exista eliminari de 2 minute fata de fotbal unde daca ai
+        // primit rosu nu mai joci deloc
+        public int EliminariEchipa1;
+        public int EliminariEchipa2;
+        public int ScorEchipa1 => GoluriEchipa1;
+        public int ScorEchipa2 => GoluriEchipa2;
+    }
+
+    // Meci e Publisher
+    public abstract class Meci {
+        public int Id { get; set; }
+        public string Data { get; set; }
+        public string Echipa1 { get; set; }
+        public string Echipa2 { get; set; }
+        public string Descriere { get; set; }
+        public abstract IStatisticiMeci Statistici { get; }
+        public List<Eveniment> EvenimenteleMeciului { get; set; } =
+            new List<Eveniment>();
+
+        // lista de subscriberi
+        private List<IMeciObserver> observatori = new
+            List<IMeciObserver>();
+
+        public void Aboneaza(IMeciObserver obs)
         {
-            void ActualizeazaStatistici(Meci meci);
+            if (!observatori.Contains(obs)) observatori.Add(obs);
         }
 
-        public class Eveniment
+        public void Dezaboneaza(IMeciObserver obs)
         {
-            public int Minut { get; set; }
-            public string Tip { get; set; }
-            public string Echipa { get; set; }
+            observatori.Remove(obs);
         }
 
-        // Meci e Publisher
-        public class Meci
+        protected void NotificaObservatori()
+        { 
+            foreach (var obs in observatori)
+            {
+                obs.ActualizeazaStatistici(Statistici);
+            }
+        }
+
+        public abstract void ProceseazaEveniment(Eveniment ev);
+
+        public override string ToString()
         {
-            // nu mai bine incapsulez toate proprietatile astea intr un struct
-            // sau eventual iterator array backed (tabla virtuala lab9 pag 15)
-            public int Id { get; set; }
-            public string Data { get; set; }
-            public string Echipa1 { get; set; }
-            public string Echipa2 { get; set; }
-            public string Descriere { get; set; }
-
-            public int GoluriEchipa1 { get; set; } = 0;
-            public int GoluriEchipa2 { get; set; } = 0;
-            public int CartonaseEchipa1 { get; set; } = 0;
-            public int CartonaseEchipa2 { get; set; } = 0;
-            public int CornereEchipa1 { get; set; } = 0;
-            public int CornereEchipa2 { get; set; } = 0;
-            public int PenaltyuriEchipa1 { get; set; } = 0;
-            public int PenaltyuriEchipa2 { get; set; } = 0;
-            public int SuturiEchipa1 { get; set; } = 0;
-            public int SuturiEchipa2 { get; set; } = 0;
-
-            public List<Eveniment> EvenimenteleMeciului { get; set; } =
-                new List<Eveniment>();
-
-            // lista de subscriberi
-            private List<IMeciObserver> observatori = new
-                List<IMeciObserver>();
-
-            public void Aboneaza(IMeciObserver obs)
-            {
-                if (!observatori.Contains(obs)) observatori.Add(obs);
-            }
-
-            public void Dezaboneaza(IMeciObserver obs)
-            {
-                observatori.Remove(obs);
-            }
-
-            private void NotificaObservatori()
-            {
-                foreach (var obs in observatori)
-                {
-                    obs.ActualizeazaStatistici(this);
-                }
-            }
-
-            public void ProceseazaEveniment(Eveniment ev)
-            {
-                if (ev.Tip == "Gol" || ev.Tip == "Gol (Penalty)")
-                {
-                    if (ev.Echipa == Echipa1) GoluriEchipa1++;
-                        else GoluriEchipa2++;
-                }
-                if (ev.Tip == "Cartonas Galben" || ev.Tip == "Cartonas Rosu")
-                {
-                    if (ev.Echipa == Echipa1) CartonaseEchipa1++; 
-                        else CartonaseEchipa2++;
-                }
-                if (ev.Tip == "Corner")
-                {
-                    if (ev.Echipa == Echipa1) CornereEchipa1++; 
-                        else CornereEchipa2++;
-                }
-                if (ev.Tip == "Sut pe poarta")
-                {
-                    if (ev.Echipa == Echipa1) SuturiEchipa1++; 
-                        else SuturiEchipa2++;
-                }
-                if (ev.Tip == "Penalty Ratat" || ev.Tip == "Gol (Penalty)")
-                {
-                    if (ev.Echipa == Echipa1) PenaltyuriEchipa1++; 
-                        else PenaltyuriEchipa2++;
-                }
-                
-                NotificaObservatori();
-            }
-
-            public override string ToString()
-            {
-                return $"{Echipa1} vs {Echipa2} ({Data})";
-            }
+            return $"{Echipa1} vs {Echipa2} ({Data})";
         }
     }
+    
+    public class MeciFotbal: Meci
+    {
+        private StatisticiMeciFotbal statistici = new StatisticiMeciFotbal();
+        public override IStatisticiMeci Statistici => statistici;
+
+        public override void ProceseazaEveniment(Eveniment ev)
+        {
+            bool e1 = ev.Echipa == Echipa1;
+
+            if (ev.Tip == "Gol" || ev.Tip == "Gol (Penalty)")
+            {
+                if (e1) statistici.GoluriEchipa1++;
+                else statistici.GoluriEchipa2++;
+            }
+            if (ev.Tip == "Cartonas Galben" || ev.Tip == "Cartonas Rosu")
+            {
+                if (e1) statistici.CartonaseEchipa1++;
+                else statistici.CartonaseEchipa2++;
+            }
+            if (ev.Tip == "Corner")
+            {
+                if (e1) statistici.CornereEchipa1++;
+                else statistici.CornereEchipa2++;
+            }
+            if (ev.Tip == "Sut pe poarta")
+            {
+                if (e1) statistici.SuturiEchipa1++;
+                else statistici.SuturiEchipa2++;
+            }
+            if (ev.Tip == "Penalty Ratat" || ev.Tip == "Gol (Penalty)")
+            {
+                if (e1) statistici.PenaltyuriEchipa1++;
+                else statistici.PenaltyuriEchipa2++;
+            }
+
+            NotificaObservatori();
+        }
+    }
+    public class MeciHandbal : Meci
+    {
+        private StatisticiMeciFotbal statistici = new StatisticiMeciFotbal();
+        public override IStatisticiMeci Statistici => statistici;
+
+        public override void ProceseazaEveniment(Eveniment ev)
+        {
+            // if uri pt statistici handbal
+
+            NotificaObservatori();
+        }
+    }
+
 }

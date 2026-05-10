@@ -1,12 +1,6 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.ComponentModel;
-using System.Data;
-using System.Drawing;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 using System.Windows.Forms;
+using Modele;
 
 namespace Proiect_IP
 {
@@ -30,7 +24,7 @@ namespace Proiect_IP
         {
             if (listBoxMeciuri.SelectedItem != null)
             {
-                Modele.Meci meciSelectat = (Modele.Meci)listBoxMeciuri.SelectedItem;
+                MeciFotbal meciSelectat = (MeciFotbal)listBoxMeciuri.SelectedItem;
                 EcranMeci ecran = new EcranMeci(meciSelectat);
                 ecran.Show();
             }
